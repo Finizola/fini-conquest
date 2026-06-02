@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fini Conquista</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=MedievalSharp&family=Cinzel:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+  :root {
+    --gold: #c8a84b;
+    --gold-light: #f0d080;
+    --gold-dark: #7a6020;
+    --red: #8b1a1a;
+    --red-light: #c0392b;
+    --blue: #1a3a6b;
+    --blue-light: #2980b9;
+    --stone: #2a2420;
+    --stone-mid: #3d3530;
+    --stone-light: #5a4f45;
+    --grass: #1a2e1a;
+    --parchment: #e8d5a0;
+    --dark: #0f0c08;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--dark);
+    font-family: 'Crimson Text', serif;
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    user-select: none;
+  }
+
+  /* ── HEADER ── */
+  #header {
+    background: linear-gradient(180deg, #1a1208 0%, #0f0c08 100%);
+    border-bottom: 2px solid var(--gold-dark);
+    padding: 6px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 10;
+  }
+
+  #header::before {
+    content: '';
+    position: absolute;
+    bottom: -1px; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+
+  .title {
+    font-family: 'Cinzel', serif;
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--gold-light);
+    text-shadow: 0 0 20px rgba(200,168,75,0.5), 2px 2px 4px #000;
+    letter-spacing: 3px;
+  }
+
+  .title span { color: var(--gold); font-size: 14px; display: block; letter-spacing: 6px; font-weight: 400; }
+
+  /* Stat bars */
+  .hud-sides { display: flex; gap: 20px; align-items: center; }
+
+  .castle-hp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    min-width: 140px;
+  }
+
+  .castle-hp label {
+    font-family: 'Cinzel', serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gold);
+  }
+
+  .hp-bar {
+    width: 140px; height: 14px;
+    background: #1a1208;
+    border: 1px solid var(--gold-dark);
+    border-radius: 2px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .hp-fill {
+    height: 100%;
+    transition: width 0.5s ease;
+    position: relative;
+  }
+
+  .hp-fill::after {
+    content: '';
+    position: absolute;
+    top: 2px; left: 4px; right: 4px;
+    height: 3px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 1px;
+  }
+
+  .hp-fill.red { background: linear-gradient(90deg, #6b0000, var(--red-light)); }
+  .hp-fill.blue { background: linear-gradient(90deg, #002a6b, var(--blue-light)); }
+
+  .hp-text {
+    font-size: 10px;
+    color: var(--parchment);
+    font-family: 'Cinzel', serif;
+  }
+
+  /* Gold display */
+  .gold-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+
+  .gold-val {
+    font-family: 'Cinzel', serif;
+    font-size: 18px;
+    color: var(--gold-light);
+    text-shadow: 0 0 10px rgba(200,168,75,0.6);
+  }
+
+  .gold-label {
+    font-size: 9px;
+    color: var(--gold-dark);
+    letter-spacing: 2px;
+    font-family: 'Cinzel', serif;
+  }
+
+  /* Timer */
+  .timer {
+    font-family: 'Cinzel', serif;
+    font-size: 24px;
+    color: var(--parchment);
+    text-shadow: 0 0 10px rgba(232,213,160,0.3);
+    letter-spacing: 4px;
+  }
+
+  /* ── MAIN GAME AREA ── */
+  #game-wrap {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+  }
+
+  /* ── SIDE PANELS ── */
+  .side-panel {
+    width: 170px;
+    background: linear-gradient(180deg, #1a1208 0%, #0f0d08 100%);
+    border-color: var(--gold-dark);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 8px;
+    position: relative;
+    z-index: 5;
+    overflow-y: auto;
+  }
+
+  .side-panel.left { border-right: 2px solid var(--gold-dark); }
+  .side-panel.right { border-left: 2px solid var(--gold-dark); }
+
+  .panel-title {
+    font-family: 'Cinzel', serif;
+    font-size: 10px;
+    color: var(--gold);
+    letter-spacing: 2px;
+    text-align: center;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--gold-dark);
+    margin-bottom: 4px;
+  }
+
+  /* Unit cards */
+  .unit-card {
+    background: linear-gradient(135deg, #1e1a10 0%, #2a2216 100%);
+    border: 1px solid var(--gold-dark);
+    border-radius: 4px;
+    padding: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .unit-card:hover {
+    border-color: var(--gold);
+    background: linear-gradient(135deg, #2a2416 0%, #3a3020 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(200,168,75,0.2);
+  }
+
+  .unit-card:active { transform: translateY(0); }
+
+  .unit-card.disabled { opacity: 0.4; cursor: not-allowed; }
+  .unit-card.disabled:hover { transform: none; box-shadow: none; }
+
+  .unit-name {
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    color: var(--gold-light);
+    margin-bottom: 3px;
+  }
+
+  .unit-stats {
+    font-size: 10px;
+    color: #9a8a6a;
+    line-height: 1.4;
+  }
+
+  .unit-cost {
+    position: absolute;
+    top: 6px; right: 6px;
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    color: var(--gold);
+  }
+
+  .unit-icon {
+    font-size: 20px;
+    margin-bottom: 3px;
+    display: block;
+  }
+
+  .lane-selector {
+    display: flex;
+    gap: 3px;
+    margin-top: 4px;
+  }
+
+  .lane-btn {
+    flex: 1;
+    padding: 3px 2px;
+    font-family: 'Cinzel', serif;
+    font-size: 9px;
+    background: #1a1510;
+    border: 1px solid var(--gold-dark);
+    color: var(--gold);
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 0.15s;
+    letter-spacing: 0.5px;
+  }
+
+  .lane-btn:hover { background: #2a2010; border-color: var(--gold); }
+  .lane-btn.active { background: var(--gold-dark); border-color: var(--gold); color: var(--gold-light); }
+
+  /* Separator */
+  .sep {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-dark), transparent);
+    margin: 4px 0;
+  }
+
+  /* Tower build */
+  .build-card {
+    background: linear-gradient(135deg, #0f1a0f 0%, #162216 100%);
+    border: 1px solid #2a4a2a;
+    border-radius: 4px;
+    padding: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .build-card:hover {
+    border-color: #4a8a4a;
+    box-shadow: 0 4px 12px rgba(74,138,74,0.2);
+    transform: translateY(-1px);
+  }
+
+  .build-card.disabled { opacity: 0.4; cursor: not-allowed; }
+  .build-card.disabled:hover { transform: none; box-shadow: none; }
+
+  .build-name {
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    color: #7acc7a;
+    margin-bottom: 3px;
+  }
+
+  /* ── CANVAS ── */
+  #gameCanvas {
+    flex: 1;
+    display: block;
+    image-rendering: pixelated;
+  }
+
+  /* ── MESSAGE LOG ── */
+  #log {
+    position: absolute;
+    bottom: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    pointer-events: none;
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .log-msg {
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    color: var(--gold-light);
+    background: rgba(15,12,8,0.85);
+    border: 1px solid var(--gold-dark);
+    padding: 4px 12px;
+    border-radius: 2px;
+    animation: fadeMsg 3s forwards;
+    text-align: center;
+    letter-spacing: 1px;
+  }
+
+  @keyframes fadeMsg {
+    0% { opacity: 0; transform: translateY(5px); }
+    15% { opacity: 1; transform: translateY(0); }
+    70% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+
+  /* ── SPEED CONTROL ── */
+  #controls {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 6px;
+    z-index: 20;
+  }
+
+  .ctrl-btn {
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    padding: 5px 14px;
+    background: #1a1510;
+    border: 1px solid var(--gold-dark);
+    color: var(--gold);
+    cursor: pointer;
+    border-radius: 2px;
+    letter-spacing: 1px;
+    transition: all 0.15s;
+  }
+
+  .ctrl-btn:hover { background: var(--gold-dark); border-color: var(--gold); }
+  .ctrl-btn.active { background: var(--gold-dark); border-color: var(--gold-light); color: var(--gold-light); }
+
+  /* ── OVERLAY ── */
+  #overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(10,8,5,0.92);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    backdrop-filter: blur(4px);
+  }
+
+  #overlay.hidden { display: none; }
+
+  .overlay-title {
+    font-family: 'Cinzel', serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: var(--gold-light);
+    text-shadow: 0 0 40px rgba(200,168,75,0.8), 0 0 80px rgba(200,168,75,0.3);
+    letter-spacing: 8px;
+    margin-bottom: 8px;
+    animation: pulse 2s infinite;
+  }
+
+  .overlay-sub {
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+    color: var(--gold);
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+  }
+
+  .overlay-result {
+    font-family: 'Cinzel', serif;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+  }
+
+  .overlay-result.victory { color: var(--gold-light); text-shadow: 0 0 30px rgba(200,168,75,0.7); }
+  .overlay-result.defeat { color: #cc3333; text-shadow: 0 0 30px rgba(200,50,50,0.7); }
+
+  @keyframes pulse {
+    0%, 100% { text-shadow: 0 0 40px rgba(200,168,75,0.8); }
+    50% { text-shadow: 0 0 60px rgba(200,168,75,1), 0 0 100px rgba(200,168,75,0.4); }
+  }
+
+  .start-btn {
+    font-family: 'Cinzel', serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 14px 40px;
+    background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+    border: 2px solid var(--gold-light);
+    color: var(--dark);
+    cursor: pointer;
+    letter-spacing: 3px;
+    border-radius: 3px;
+    transition: all 0.2s;
+    box-shadow: 0 0 20px rgba(200,168,75,0.3);
+  }
+
+  .start-btn:hover {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    box-shadow: 0 0 40px rgba(200,168,75,0.6);
+    transform: scale(1.05);
+  }
+
+  .decor-line {
+    width: 300px; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 20px 0;
+  }
+
+  .instructions {
+    font-size: 13px;
+    color: #9a8a6a;
+    text-align: center;
+    line-height: 1.8;
+    max-width: 400px;
+  }
+</style>
+</head>
+<body>
+
+<!-- OVERLAY -->
+<div id="overlay">
+  <div class="overlay-title">FINI CONQUISTA</div>
+  <div class="overlay-sub">⚔ &nbsp; O PLANETA EM CHAMAS &nbsp; ⚔</div>
+  <div class="decor-line"></div>
+  <div class="instructions">
+    Recrute unidades e envie-as pelas 3 lanes<br>
+    Capture pontos estratégicos para ganhar ouro<br>
+    Destrua o castelo inimigo para vencer
+  </div>
+  <div class="decor-line"></div>
+  <button class="start-btn" onclick="startGame()">INICIAR BATALHA</button>
+</div>
+
+<!-- HEADER -->
+<div id="header">
+  <div class="hud-sides">
+    <div class="castle-hp">
+      <label>⚔ SEU CASTELO</label>
+      <div class="hp-bar"><div class="hp-fill red" id="hp-player" style="width:100%"></div></div>
+      <div class="hp-text" id="hp-player-text">1000 / 1000</div>
+    </div>
+  </div>
+
+  <div style="text-align:center">
+    <div class="title">FINI CONQUISTA <span>MAPA DE COMBATE</span></div>
+    <div class="timer" id="timer">00:00</div>
+  </div>
+
+  <div class="hud-sides">
+    <div class="castle-hp">
+      <label>CASTELO INIMIGO ⚔</label>
+      <div class="hp-bar"><div class="hp-fill blue" id="hp-enemy" style="width:100%"></div></div>
+      <div class="hp-text" id="hp-enemy-text">1000 / 1000</div>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div id="game-wrap">
+
+  <!-- LEFT PANEL (Player) -->
+  <div class="side-panel left" id="left-panel">
+    <div class="panel-title">⚔ RECRUTAR</div>
+
+    <div class="gold-display">
+      <div class="gold-val" id="player-gold">💰 150</div>
+      <div class="gold-label">OURO DISPONÍVEL</div>
+    </div>
+
+    <div class="sep"></div>
+
+    <!-- Units -->
+    <div class="unit-card" id="card-infantry" onclick="selectUnit('infantry')">
+      <span class="unit-icon">🪖</span>
+      <div class="unit-name">INFANTARIA</div>
+      <div class="unit-cost">50</div>
+      <div class="unit-stats">❤ 80 &nbsp; ⚔ 12 &nbsp; 🐢 slow</div>
+      <div class="unit-stats" style="color:#6a8a6a">Marcha em linha reta</div>
+      <div class="lane-selector" id="lane-infantry">
+        <button class="lane-btn active" onclick="setLane(event,'infantry',0)">N</button>
+        <button class="lane-btn" onclick="setLane(event,'infantry',1)">C</button>
+        <button class="lane-btn" onclick="setLane(event,'infantry',2)">S</button>
+      </div>
+    </div>
+
+    <div class="unit-card" id="card-cavalry" onclick="selectUnit('cavalry')">
+      <span class="unit-icon">🏇</span>
+      <div class="unit-name">CAVALARIA</div>
+      <div class="unit-cost">90</div>
+      <div class="unit-stats">❤ 60 &nbsp; ⚔ 20 &nbsp; ⚡ fast</div>
+      <div class="unit-stats" style="color:#6a8a6a">Avança em zigue-zague</div>
+      <div class="lane-selector" id="lane-cavalry">
+        <button class="lane-btn active" onclick="setLane(event,'cavalry',0)">N</button>
+        <button class="lane-btn" onclick="setLane(event,'cavalry',1)">C</button>
+        <button class="lane-btn" onclick="setLane(event,'cavalry',2)">S</button>
+      </div>
+    </div>
+
+    <div class="unit-card" id="card-archer" onclick="selectUnit('archer')">
+      <span class="unit-icon">🏹</span>
+      <div class="unit-name">ARQUEIRO</div>
+      <div class="unit-cost">70</div>
+      <div class="unit-stats">❤ 45 &nbsp; ⚔ 15 &nbsp; 🎯 range</div>
+      <div class="unit-stats" style="color:#6a8a6a">Atira enquanto recua</div>
+      <div class="lane-selector" id="lane-archer">
+        <button class="lane-btn active" onclick="setLane(event,'archer',0)">N</button>
+        <button class="lane-btn" onclick="setLane(event,'archer',1)">C</button>
+        <button class="lane-btn" onclick="setLane(event,'archer',2)">S</button>
+      </div>
+    </div>
+
+    <div class="sep"></div>
+    <div class="panel-title">🏗 CONSTRUIR</div>
+
+    <div class="build-card" id="card-tower" onclick="buildTower()">
+      <span class="unit-icon">🗼</span>
+      <div class="build-name">TORRE DE SETAS</div>
+      <div class="unit-cost" style="color:#7acc7a">120</div>
+      <div class="unit-stats" style="color:#5a7a5a">Defende o castelo</div>
+    </div>
+
+  </div>
+
+  <!-- CANVAS -->
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- RIGHT PANEL (Enemy info) -->
+  <div class="side-panel right">
+    <div class="panel-title">⚠ INIMIGO</div>
+
+    <div class="gold-display">
+      <div class="gold-val" id="enemy-gold">💰 150</div>
+      <div class="gold-label">OURO INIMIGO</div>
+    </div>
+
+    <div class="sep"></div>
+
+    <div class="unit-card" style="cursor:default">
+      <span class="unit-icon">🪖</span>
+      <div class="unit-name" style="color:#cc8888">INFANTARIA</div>
+      <div class="unit-stats">❤ 80 &nbsp; ⚔ 12</div>
+    </div>
+    <div class="unit-card" style="cursor:default">
+      <span class="unit-icon">🏇</span>
+      <div class="unit-name" style="color:#cc8888">CAVALARIA</div>
+      <div class="unit-stats">❤ 60 &nbsp; ⚔ 20</div>
+    </div>
+    <div class="unit-card" style="cursor:default">
+      <span class="unit-icon">🏹</span>
+      <div class="unit-name" style="color:#cc8888">ARQUEIRO</div>
+      <div class="unit-stats">❤ 45 &nbsp; ⚔ 15</div>
+    </div>
+
+    <div class="sep"></div>
+    <div class="panel-title">📊 PONTOS</div>
+
+    <div id="score-display" style="font-family:'Cinzel',serif;font-size:11px;color:var(--gold);text-align:center;line-height:2">
+      Norte: —<br>Centro: —<br>Sul: —
+    </div>
+  </div>
+</div>
+
+<!-- Message log -->
+<div id="log"></div>
+
+<!-- Speed controls -->
+<div id="controls">
+  <button class="ctrl-btn active" id="btn-1x" onclick="setSpeed(1)">1×</button>
+  <button class="ctrl-btn" id="btn-2x" onclick="setSpeed(2)">2×</button>
+  <button class="ctrl-btn" id="btn-pause" onclick="togglePause()">⏸</button>
+</div>
+
+<script>
+// ─── STATE ───────────────────────────────────────────────
+const canvas = document.getElementById('gameCanvas');
+const ctx = canvas.getContext('2d');
+
+let gameRunning = false;
+let paused = false;
+let gameSpeed = 1;
+let frameCount = 0;
+let elapsed = 0; // seconds
+let lastTime = 0;
+
+const PLAYER = 'player';
+const ENEMY  = 'enemy';
+
+const state = {
+  player: { gold: 150, castleHp: 1000, maxHp: 1000, towers: [] },
+  enemy:  { gold: 150, castleHp: 1000, maxHp: 1000, towers: [] },
+  units: [],
+  projectiles: [],
+  particles: [],
+  strategicPoints: [],
+  selectedLanes: { infantry: 0, cavalry: 0, archer: 0 },
+};
+
+// ─── CANVAS SIZING ────────────────────────────────────────
+function resizeCanvas() {
+  const wrap = document.getElementById('game-wrap');
+  const panel = 170;
+  canvas.width  = wrap.clientWidth - panel * 2;
+  canvas.height = wrap.clientHeight;
+  if (gameRunning) initMap();
+}
+window.addEventListener('resize', resizeCanvas);
+resizeCanvas();
+
+// ─── MAP ─────────────────────────────────────────────────
+const LANES = 3;
+let laneY = [];
+let castleW, castleH;
+
+function initMap() {
+  const W = canvas.width, H = canvas.height;
+  laneY = [H * 0.18, H * 0.5, H * 0.82];
+  castleW = 60; castleH = 110;
+
+  // Strategic points: 2 per lane
+  state.strategicPoints = [];
+  for (let l = 0; l < LANES; l++) {
+    for (let i = 0; i < 2; i++) {
+      const x = W * (i === 0 ? 0.32 : 0.68);
+      state.strategicPoints.push({
+        x, y: laneY[l],
+        lane: l,
+        owner: null, // null | PLAYER | ENEMY
+        progress: 0, // 0–1 towards capture
+        capturingTeam: null,
+        radius: 22,
+        goldTimer: 0,
+        id: `sp_${l}_${i}`
+      });
+    }
+  }
+}
+
+// ─── UNIT DEFINITIONS ────────────────────────────────────
+const UNIT_DEFS = {
+  infantry: {
+    hp: 80, maxHp: 80, atk: 12, speed: 38, range: 28, cost: 50,
+    color: '#c8a84b', size: 9,
+    move(u, dt) { // straight
+      u.x += u.dir * u.speed * dt;
+    }
+  },
+  cavalry: {
+    hp: 60, maxHp: 60, atk: 20, speed: 75, range: 24, cost: 90,
+    color: '#e07030', size: 11,
+    move(u, dt) { // zigzag
+      u.x += u.dir * u.speed * dt;
+      u.zigTimer = (u.zigTimer||0) + dt;
+      u.y = u.baseY + Math.sin(u.zigTimer * 3.5) * 18;
+    }
+  },
+  archer: {
+    hp: 45, maxHp: 45, atk: 15, speed: 28, range: 90, cost: 70,
+    color: '#60a060', size: 8,
+    move(u, dt) {
+      u.x += u.dir * u.speed * dt;
+    }
+  }
+};
+
+// ─── SPAWN ────────────────────────────────────────────────
+function spawnUnit(type, team, lane) {
+  const def = UNIT_DEFS[type];
+  const W = canvas.width;
+  const isPlayer = team === PLAYER;
+  const x = isPlayer ? 62 : W - 62;
+  const y = laneY[lane];
+
+  state.units.push({
+    ...JSON.parse(JSON.stringify(def)),
+    type, team, lane,
+    x, y, baseY: y,
+    dir: isPlayer ? 1 : -1,
+    attacking: false,
+    attackCd: 0,
+    zigTimer: Math.random() * Math.PI * 2,
+    id: Math.random()
+  });
+}
+
+// ─── PLAYER ACTIONS ──────────────────────────────────────
+function selectUnit(type) {
+  const cost = UNIT_DEFS[type].cost;
+  if (state.player.gold < cost) { showMsg('Ouro insuficiente!'); return; }
+  state.player.gold -= cost;
+  spawnUnit(type, PLAYER, state.selectedLanes[type]);
+  showMsg(`${type.charAt(0).toUpperCase()+type.slice(1)} recrutada!`);
+}
+
+function setLane(e, type, lane) {
+  e.stopPropagation();
+  state.selectedLanes[type] = lane;
+  const btns = document.querySelectorAll(`#lane-${type} .lane-btn`);
+  btns.forEach((b,i) => b.classList.toggle('active', i === lane));
+}
+
+function buildTower() {
+  if (state.player.gold < 120) { showMsg('Ouro insuficiente!'); return; }
+  state.player.gold -= 120;
+  state.player.towers.push({ hp: 200, maxHp: 200, atk: 18, range: 110, cd: 0 });
+  showMsg('Torre construída!');
+}
+
+// ─── AI ──────────────────────────────────────────────────
+let aiTimer = 0;
+let aiLane = 0;
+
+function updateAI(dt) {
+  aiTimer += dt;
+  const interval = 3.5 / gameSpeed;
+  if (aiTimer < interval) return;
+  aiTimer = 0;
+
+  // pick what to spawn
+  const options = ['infantry','cavalry','archer'].filter(t => state.enemy.gold >= UNIT_DEFS[t].cost);
+  if (options.length === 0) return;
+
+  // bias toward lanes where enemy is winning strategic points
+  const weakLanes = state.strategicPoints
+    .filter(p => p.owner === PLAYER)
+    .map(p => p.lane);
+
+  let lane;
+  if (weakLanes.length > 0 && Math.random() < 0.5) {
+    lane = weakLanes[Math.floor(Math.random()*weakLanes.length)];
+  } else {
+    lane = Math.floor(Math.random()*3);
+  }
+
+  const type = options[Math.floor(Math.random()*options.length)];
+  state.enemy.gold -= UNIT_DEFS[type].cost;
+  spawnUnit(type, ENEMY, lane);
+}
+
+// ─── STRATEGIC POINTS ────────────────────────────────────
+function updateStrategicPoints(dt) {
+  for (const sp of state.strategicPoints) {
+    // find units near this point
+    const near = state.units.filter(u =>
+      Math.hypot(u.x - sp.x, u.y - sp.y) < sp.radius + 20
+    );
+    const playerNear = near.filter(u => u.team === PLAYER).length;
+    const enemyNear  = near.filter(u => u.team === ENEMY).length;
+
+    if (playerNear > 0 && enemyNear === 0) {
+      sp.capturingTeam = PLAYER;
+      sp.progress = Math.min(1, sp.progress + dt * 0.35);
+    } else if (enemyNear > 0 && playerNear === 0) {
+      sp.capturingTeam = ENEMY;
+      sp.progress = Math.min(1, sp.progress + dt * 0.35);
+    } else if (playerNear === 0 && enemyNear === 0) {
+      sp.progress = Math.max(0, sp.progress - dt * 0.1);
+      if (sp.progress === 0) sp.capturingTeam = null;
+    }
+
+    if (sp.progress >= 1 && sp.capturingTeam && sp.owner !== sp.capturingTeam) {
+      sp.owner = sp.capturingTeam;
+      sp.progress = 1;
+      showMsg(sp.owner === PLAYER ? '⚑ Ponto capturado!' : '⚑ Ponto perdido!');
+    }
+
+    // Gold income
+    if (sp.owner) {
+      sp.goldTimer += dt;
+      if (sp.goldTimer >= 4) {
+        sp.goldTimer = 0;
+        state[sp.owner].gold += 20;
+      }
+    }
+  }
+}
+
+// ─── COMBAT ──────────────────────────────────────────────
+function updateUnits(dt) {
+  for (const u of state.units) {
+    if (u.hp <= 0) continue;
+
+    // find nearest enemy
+    const enemies = state.units.filter(e =>
+      e.team !== u.team && e.hp > 0
+    );
+    const nearest = enemies.reduce((best, e) => {
+      const d = Math.hypot(e.x - u.x, e.y - u.y);
+      return (!best || d < best.dist) ? {e, dist:d} : best;
+    }, null);
+
+    const def = UNIT_DEFS[u.type];
+
+    if (nearest && nearest.dist <= def.range) {
+      // Attack
+      u.attackCd -= dt;
+      if (u.attackCd <= 0) {
+        u.attackCd = 1.2;
+        nearest.e.hp -= u.atk;
+        spawnProjectile(u, nearest.e);
+        if (nearest.e.hp <= 0) {
+          spawnParticles(nearest.e.x, nearest.e.y, '#cc4444', 6);
+        }
+      }
+    } else {
+      // Move
+      def.move(u, dt * gameSpeed);
+
+      // Attack enemy castle
+      const W = canvas.width;
+      const isPlayer = u.team === PLAYER;
+      const castleX = isPlayer ? W - castleW/2 - 2 : castleW/2 + 2;
+      const dCastle = Math.abs(u.x - castleX);
+      if (dCastle < 50) {
+        u.attackCd -= dt;
+        if (u.attackCd <= 0) {
+          u.attackCd = 1.5;
+          const target = isPlayer ? state.enemy : state.player;
+          target.castleHp -= u.atk;
+          spawnParticles(castleX, u.y, isPlayer ? '#4488ff' : '#cc4444', 4);
+        }
+      }
+
+      // Tower attacks
+      const myTowers = state[u.team === PLAYER ? 'enemy' : 'player'].towers;
+      // (handled in tower update)
+    }
+  }
+
+  // Remove dead
+  state.units = state.units.filter(u => u.hp > 0);
+
+  // Clamp y to lane
+  for (const u of state.units) {
+    const ly = laneY[u.lane];
+    if (u.type !== 'cavalry') u.y = ly;
+    u.y = Math.max(20, Math.min(canvas.height - 20, u.y));
+  }
+}
+
+// ─── TOWERS ──────────────────────────────────────────────
+function updateTowers(dt) {
+  const W = canvas.width;
+
+  for (const tower of state.player.towers) {
+    const tx = 50; // near player castle
+    tower.cd -= dt;
+    if (tower.cd > 0) continue;
+
+    const target = state.units.filter(u => u.team === ENEMY && u.hp > 0)
+      .reduce((best, e) => {
+        const d = Math.hypot(e.x - tx, e.y - (canvas.height/2));
+        return (!best || d < best.dist) ? {e, dist:d} : best;
+      }, null);
+
+    if (target && target.dist < tower.range) {
+      tower.cd = 1.8;
+      target.e.hp -= tower.atk;
+      spawnProjectile({x:tx, y:canvas.height/2}, target.e, '#7acc7a');
+      if (target.e.hp <= 0) spawnParticles(target.e.x, target.e.y, '#7acc7a', 6);
+    }
+  }
+}
+
+// ─── PROJECTILES ─────────────────────────────────────────
+function spawnProjectile(from, to, color) {
+  state.projectiles.push({
+    x: from.x, y: from.y,
+    tx: to.x, ty: to.y,
+    color: color || (from.team === PLAYER ? '#c8a84b' : '#cc5555'),
+    life: 1
+  });
+}
+
+function updateProjectiles(dt) {
+  for (const p of state.projectiles) {
+    p.life -= dt * 3 * gameSpeed;
+    p.x += (p.tx - p.x) * dt * 6 * gameSpeed;
+    p.y += (p.ty - p.y) * dt * 6 * gameSpeed;
+  }
+  state.projectiles = state.projectiles.filter(p => p.life > 0);
+}
+
+// ─── PARTICLES ───────────────────────────────────────────
+function spawnParticles(x, y, color, count) {
+  for (let i = 0; i < count; i++) {
+    const angle = Math.random() * Math.PI * 2;
+    const speed = 30 + Math.random() * 60;
+    state.particles.push({
+      x, y,
+      vx: Math.cos(angle) * speed,
+      vy: Math.sin(angle) * speed,
+      color,
+      life: 0.6 + Math.random() * 0.4,
+      size: 2 + Math.random() * 3
+    });
+  }
+}
+
+function updateParticles(dt) {
+  for (const p of state.particles) {
+    p.x += p.vx * dt * gameSpeed;
+    p.y += p.vy * dt * gameSpeed;
+    p.vy += 60 * dt;
+    p.life -= dt * gameSpeed;
+  }
+  state.particles = state.particles.filter(p => p.life > 0);
+}
+
+// ─── GOLD INCOME ─────────────────────────────────────────
+let incomeTimer = 0;
+function updateIncome(dt) {
+  incomeTimer += dt;
+  if (incomeTimer >= 5) {
+    incomeTimer = 0;
+    state.player.gold += 30;
+    state.enemy.gold  += 30;
+  }
+}
+
+// ─── DRAW ─────────────────────────────────────────────────
+function draw() {
+  const W = canvas.width, H = canvas.height;
+  ctx.clearRect(0, 0, W, H);
+
+  drawBackground(W, H);
+  drawLanes(W, H);
+  drawStrategicPoints();
+  drawCastles(W, H);
+  drawUnits();
+  drawProjectiles();
+  drawParticles();
+  drawHUD();
+}
+
+function drawBackground(W, H) {
+  // Dark alien earth
+  const grad = ctx.createLinearGradient(0, 0, 0, H);
+  grad.addColorStop(0, '#0c1a0c');
+  grad.addColorStop(0.5, '#0f1a10');
+  grad.addColorStop(1, '#0c1408');
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, W, H);
+
+  // Subtle grid
+  ctx.strokeStyle = 'rgba(50,80,50,0.08)';
+  ctx.lineWidth = 1;
+  for (let x = 0; x < W; x += 40) {
+    ctx.beginPath(); ctx.moveTo(x,0); ctx.lineTo(x,H); ctx.stroke();
+  }
+  for (let y = 0; y < H; y += 40) {
+    ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(W,y); ctx.stroke();
+  }
+
+  // Lane separators (subtle grass strips)
+  const midY1 = (laneY[0] + laneY[1]) / 2;
+  const midY2 = (laneY[1] + laneY[2]) / 2;
+  [midY1, midY2].forEach(my => {
+    ctx.fillStyle = 'rgba(10,30,10,0.5)';
+    ctx.fillRect(0, my - 8, W, 16);
+  });
+}
+
+function drawLanes(W, H) {
+  const laneLabels = ['NORTE', 'CENTRO', 'SUL'];
+  for (let i = 0; i < LANES; i++) {
+    const y = laneY[i];
+    // Lane road
+    ctx.fillStyle = 'rgba(30,25,15,0.6)';
+    ctx.fillRect(castleW, y - 20, W - castleW*2, 40);
+    ctx.strokeStyle = 'rgba(120,100,60,0.2)';
+    ctx.lineWidth = 1;
+    ctx.strokeRect(castleW, y - 20, W - castleW*2, 40);
+
+    // Direction arrows
+    for (let ax = 120; ax < W - 120; ax += 90) {
+      ctx.fillStyle = 'rgba(120,100,60,0.12)';
+      ctx.font = '14px serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('→', ax, y + 5);
+    }
+
+    // Lane label
+    ctx.font = '10px Cinzel, serif';
+    ctx.fillStyle = 'rgba(200,168,75,0.25)';
+    ctx.textAlign = 'left';
+    ctx.fillText(laneLabels[i], castleW + 8, y - 6);
+  }
+}
+
+function drawStrategicPoints() {
+  const now = Date.now() / 1000;
+  for (const sp of state.strategicPoints) {
+    const { x, y, owner, progress, capturingTeam, radius } = sp;
+
+    // Outer ring
+    ctx.beginPath();
+    ctx.arc(x, y, radius + 4, 0, Math.PI * 2);
+    ctx.strokeStyle = owner === PLAYER ? 'rgba(200,168,75,0.5)' :
+                      owner === ENEMY  ? 'rgba(180,60,60,0.5)' :
+                      'rgba(100,100,100,0.3)';
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+
+    // Background circle
+    ctx.beginPath();
+    ctx.arc(x, y, radius, 0, Math.PI * 2);
+    ctx.fillStyle = owner === PLAYER ? 'rgba(200,168,75,0.15)' :
+                    owner === ENEMY  ? 'rgba(180,60,60,0.15)' :
+                    'rgba(30,30,30,0.5)';
+    ctx.fill();
+
+    // Capture progress arc
+    if (progress > 0 && progress < 1) {
+      ctx.beginPath();
+      ctx.arc(x, y, radius, -Math.PI/2, -Math.PI/2 + progress * Math.PI * 2);
+      ctx.strokeStyle = capturingTeam === PLAYER ? '#c8a84b' : '#cc4444';
+      ctx.lineWidth = 3;
+      ctx.stroke();
+    }
+
+    // Center icon
+    ctx.font = '14px serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(owner === PLAYER ? '⚑' : owner === ENEMY ? '⚑' : '◆', x, y);
+
+    // Pulse if owned
+    if (owner) {
+      const pulse = 0.3 + 0.1 * Math.sin(now * 2 + sp.x);
+      ctx.beginPath();
+      ctx.arc(x, y, radius + 6 + pulse * 4, 0, Math.PI * 2);
+      ctx.strokeStyle = owner === PLAYER ? `rgba(200,168,75,${pulse})` : `rgba(180,60,60,${pulse})`;
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+  }
+  ctx.textBaseline = 'alphabetic';
+}
+
+function drawCastles(W, H) {
+  // Player castle (left)
+  drawCastle(2, H/2, PLAYER);
+  // Enemy castle (right)
+  drawCastle(W - castleW - 2, H/2, ENEMY);
+
+  // Towers
+  for (let i = 0; i < state.player.towers.length; i++) {
+    drawTower(castleW + 10 + i * 22, H/2, PLAYER);
+  }
+}
+
+function drawCastle(x, cy, team) {
+  const isPlayer = team === PLAYER;
+  const w = castleW, h = castleH;
+  const top = cy - h/2;
+
+  // Shadow
+  ctx.fillStyle = 'rgba(0,0,0,0.4)';
+  ctx.fillRect(x + 4, top + 4, w, h);
+
+  // Walls
+  const wallGrad = ctx.createLinearGradient(x, 0, x+w, 0);
+  if (isPlayer) {
+    wallGrad.addColorStop(0, '#5a4530');
+    wallGrad.addColorStop(1, '#3a2d1e');
+  } else {
+    wallGrad.addColorStop(0, '#3a2020');
+    wallGrad.addColorStop(1, '#5a2020');
+  }
+  ctx.fillStyle = wallGrad;
+  ctx.fillRect(x, top, w, h);
+
+  // Stone texture lines
+  ctx.strokeStyle = 'rgba(0,0,0,0.3)';
+  ctx.lineWidth = 1;
+  for (let row = 0; row < 5; row++) {
+    ctx.beginPath();
+    ctx.moveTo(x, top + row * (h/5));
+    ctx.lineTo(x+w, top + row * (h/5));
+    ctx.stroke();
+  }
+
+  // Battlements
+  const merlonW = 8, merlonH = 12, merlonGap = 4;
+  ctx.fillStyle = isPlayer ? '#6a5540' : '#6a3030';
+  for (let mx = x; mx < x + w - merlonW; mx += merlonW + merlonGap) {
+    ctx.fillRect(mx, top - merlonH, merlonW, merlonH);
+  }
+
+  // Gate
+  const gateX = isPlayer ? x + w - 16 : x;
+  ctx.fillStyle = '#1a1208';
+  ctx.beginPath();
+  ctx.rect(gateX, cy - 18, 16, 36);
+  ctx.fill();
+  ctx.beginPath();
+  ctx.arc(gateX + 8, cy - 18, 8, Math.PI, 0);
+  ctx.fill();
+
+  // Banner
+  const flagX = x + w/2;
+  ctx.fillStyle = isPlayer ? '#8b1a1a' : '#1a3a6b';
+  ctx.beginPath();
+  ctx.moveTo(flagX, top - 30);
+  ctx.lineTo(flagX + 14, top - 22);
+  ctx.lineTo(flagX, top - 14);
+  ctx.fill();
+  ctx.strokeStyle = isPlayer ? '#c8a84b' : '#6090d0';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(flagX, top - 32);
+  ctx.lineTo(flagX, top);
+  ctx.stroke();
+
+  // HP overlay
+  const hpPct = team === PLAYER ?
+    state.player.castleHp / state.player.maxHp :
+    state.enemy.castleHp / state.enemy.maxHp;
+
+  if (hpPct < 1) {
+    ctx.fillStyle = `rgba(180,30,30,${(1-hpPct)*0.6})`;
+    ctx.fillRect(x, top, w, h * (1 - hpPct));
+  }
+}
+
+function drawTower(x, cy, team) {
+  ctx.fillStyle = '#4a3a25';
+  ctx.fillRect(x - 8, cy - 30, 16, 60);
+  ctx.fillStyle = '#5a4a35';
+  ctx.fillRect(x - 10, cy - 36, 20, 12);
+  ctx.fillStyle = '#7acc7a';
+  ctx.beginPath();
+  ctx.arc(x, cy - 30, 4, 0, Math.PI*2);
+  ctx.fill();
+}
+
+function drawUnits() {
+  for (const u of state.units) {
+    if (u.hp <= 0) continue;
+    const def = UNIT_DEFS[u.type];
+    const isPlayer = u.team === PLAYER;
+
+    // Shadow
+    ctx.fillStyle = 'rgba(0,0,0,0.3)';
+    ctx.beginPath();
+    ctx.ellipse(u.x, u.y + def.size, def.size * 0.8, def.size * 0.3, 0, 0, Math.PI*2);
+    ctx.fill();
+
+    // Body
+    ctx.fillStyle = def.color;
+    ctx.shadowColor = def.color;
+    ctx.shadowBlur = 6;
+
+    if (u.type === 'cavalry') {
+      // Horse shape
+      ctx.beginPath();
+      ctx.ellipse(u.x, u.y, def.size * 1.4, def.size * 0.8, 0, 0, Math.PI*2);
+      ctx.fill();
+    } else if (u.type === 'archer') {
+      // Diamond
+      ctx.beginPath();
+      ctx.moveTo(u.x, u.y - def.size);
+      ctx.lineTo(u.x + def.size, u.y);
+      ctx.lineTo(u.x, u.y + def.size);
+      ctx.lineTo(u.x - def.size, u.y);
+      ctx.closePath();
+      ctx.fill();
+    } else {
+      // Circle (infantry)
+      ctx.beginPath();
+      ctx.arc(u.x, u.y, def.size, 0, Math.PI*2);
+      ctx.fill();
+    }
+    ctx.shadowBlur = 0;
+
+    // Team indicator
+    ctx.fillStyle = isPlayer ? '#c8a84b' : '#cc4444';
+    ctx.beginPath();
+    ctx.arc(u.x, u.y - def.size - 3, 3, 0, Math.PI*2);
+    ctx.fill();
+
+    // HP bar
+    const barW = def.size * 2.5;
+    const hpPct = u.hp / u.maxHp;
+    ctx.fillStyle = '#1a1a1a';
+    ctx.fillRect(u.x - barW/2, u.y - def.size - 12, barW, 4);
+    ctx.fillStyle = hpPct > 0.5 ? '#4a9a4a' : hpPct > 0.25 ? '#aa8030' : '#cc3333';
+    ctx.fillRect(u.x - barW/2, u.y - def.size - 12, barW * hpPct, 4);
+  }
+}
+
+function drawProjectiles() {
+  for (const p of state.projectiles) {
+    ctx.fillStyle = p.color;
+    ctx.globalAlpha = p.life;
+    ctx.shadowColor = p.color;
+    ctx.shadowBlur = 6;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, 3, 0, Math.PI*2);
+    ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+  ctx.shadowBlur = 0;
+}
+
+function drawParticles() {
+  for (const p of state.particles) {
+    ctx.globalAlpha = Math.max(0, p.life);
+    ctx.fillStyle = p.color;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.size, 0, Math.PI*2);
+    ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+}
+
+function drawHUD() {
+  // Lane labels on canvas edges
+  const laneNames = ['NORTE','CENTRO','SUL'];
+  for (let i = 0; i < LANES; i++) {
+    ctx.font = '9px Cinzel, serif';
+    ctx.fillStyle = 'rgba(200,168,75,0.4)';
+    ctx.textAlign = 'right';
+    ctx.fillText(laneNames[i], canvas.width - 4, laneY[i] - 8);
+  }
+}
+
+// ─── HUD UPDATE ──────────────────────────────────────────
+function updateHUD() {
+  // Castle HPs
+  const pHp = Math.max(0, state.player.castleHp);
+  const eHp = Math.max(0, state.enemy.castleHp);
+  document.getElementById('hp-player').style.width = (pHp/state.player.maxHp*100)+'%';
+  document.getElementById('hp-enemy').style.width  = (eHp/state.enemy.maxHp*100)+'%';
+  document.getElementById('hp-player-text').textContent = `${pHp} / ${state.player.maxHp}`;
+  document.getElementById('hp-enemy-text').textContent  = `${eHp} / ${state.enemy.maxHp}`;
+
+  // Gold
+  document.getElementById('player-gold').textContent = '💰 ' + Math.floor(state.player.gold);
+  document.getElementById('enemy-gold').textContent  = '💰 ' + Math.floor(state.enemy.gold);
+
+  // Timer
+  const m = Math.floor(elapsed/60).toString().padStart(2,'0');
+  const s = Math.floor(elapsed%60).toString().padStart(2,'0');
+  document.getElementById('timer').textContent = `${m}:${s}`;
+
+  // Strategic points score
+  const laneNames = ['Norte','Centro','Sul'];
+  let scoreHTML = '';
+  for (let i = 0; i < LANES; i++) {
+    const pts = state.strategicPoints.filter(p => p.lane === i);
+    const ownedByPlayer = pts.filter(p => p.owner === PLAYER).length;
+    const ownedByEnemy  = pts.filter(p => p.owner === ENEMY).length;
+    const icon = ownedByPlayer > ownedByEnemy ? '🟡' : ownedByEnemy > ownedByPlayer ? '🔴' : '⬜';
+    scoreHTML += `${laneNames[i]}: ${icon} ${ownedByPlayer}-${ownedByEnemy}<br>`;
+  }
+  document.getElementById('score-display').innerHTML = scoreHTML;
+
+  // Card states
+  ['infantry','cavalry','archer'].forEach(t => {
+    const card = document.getElementById(`card-${t}`);
+    card.classList.toggle('disabled', state.player.gold < UNIT_DEFS[t].cost);
+  });
+  const towerCard = document.getElementById('card-tower');
+  if (towerCard) towerCard.classList.toggle('disabled', state.player.gold < 120);
+}
+
+// ─── GAME LOOP ────────────────────────────────────────────
+function gameLoop(timestamp) {
+  if (!gameRunning) return;
+  if (!lastTime) lastTime = timestamp;
+  let dt = (timestamp - lastTime) / 1000;
+  lastTime = timestamp;
+  dt = Math.min(dt, 0.05); // cap at 50ms
+
+  if (!paused) {
+    elapsed += dt * gameSpeed;
+
+    updateIncome(dt * gameSpeed);
+    updateAI(dt);
+    updateUnits(dt * gameSpeed);
+    updateTowers(dt * gameSpeed);
+    updateStrategicPoints(dt * gameSpeed);
+    updateProjectiles(dt);
+    updateParticles(dt);
+    updateHUD();
+
+    // Check end
+    if (state.player.castleHp <= 0) { endGame(false); return; }
+    if (state.enemy.castleHp  <= 0) { endGame(true);  return; }
+  }
+
+  draw();
+  requestAnimationFrame(gameLoop);
+}
+
+// ─── MESSAGES ────────────────────────────────────────────
+function showMsg(text) {
+  const log = document.getElementById('log');
+  const div = document.createElement('div');
+  div.className = 'log-msg';
+  div.textContent = text;
+  log.appendChild(div);
+  setTimeout(() => div.remove(), 3100);
+}
+
+// ─── SPEED ───────────────────────────────────────────────
+function setSpeed(s) {
+  gameSpeed = s;
+  document.getElementById('btn-1x').classList.toggle('active', s===1);
+  document.getElementById('btn-2x').classList.toggle('active', s===2);
+}
+
+function togglePause() {
+  paused = !paused;
+  document.getElementById('btn-pause').textContent = paused ? '▶' : '⏸';
+  document.getElementById('btn-pause').classList.toggle('active', paused);
+}
+
+// ─── START / END ─────────────────────────────────────────
+function startGame() {
+  document.getElementById('overlay').classList.add('hidden');
+  gameRunning = true;
+  lastTime = 0;
+  elapsed = 0;
+
+  state.player.gold = 150; state.player.castleHp = 1000; state.player.towers = [];
+  state.enemy.gold  = 150; state.enemy.castleHp  = 1000; state.enemy.towers  = [];
+  state.units = [];
+  state.projectiles = [];
+  state.particles = [];
+
+  initMap();
+  requestAnimationFrame(gameLoop);
+  showMsg('⚔ A batalha começou!');
+}
+
+function endGame(victory) {
+  gameRunning = false;
+  const overlay = document.getElementById('overlay');
+  overlay.innerHTML = `
+    <div class="overlay-title">FINI CONQUISTA</div>
+    <div class="overlay-result ${victory ? 'victory' : 'defeat'}">
+      ${victory ? '⚑ VITÓRIA!' : '☠ DERROTA'}
+    </div>
+    <div class="overlay-sub">${victory ? 'O castelo inimigo ruiu!' : 'Seu castelo foi destruído!'}</div>
+    <div class="decor-line"></div>
+    <div class="instructions">Tempo de batalha: ${Math.floor(elapsed/60)}m ${Math.floor(elapsed%60)}s</div>
+    <div class="decor-line"></div>
+    <button class="start-btn" onclick="startGame()">NOVA BATALHA</button>
+  `;
+  overlay.classList.remove('hidden');
+}
+
+// Initial resize
+resizeCanvas();
+</script>
+</body>
+</html>

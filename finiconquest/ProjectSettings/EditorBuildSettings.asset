@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MenuPrincipal.unity
+    guid: bcec9636346f29547b74ea861c6f86f4
+  - enabled: 1
+    path: Assets/Scenes/BattleMap_Floresta.unity
+    guid: d148645cd9832e04cb5238df812b5b38
+  - enabled: 1
+    path: Assets/Scenes/BattleMap_Vulcao.unity
+    guid: eb8d125d515f80447ae5e0a17bd1dec9
+  - enabled: 1
+    path: Assets/Scenes/BattleMap_Neve.unity
+    guid: 3ab7ffb79484adb46a4e0a1392d67b17
+  - enabled: 1
+    path: Assets/Scenes/BattleMap_Pantano.unity
+    guid: 765f29bd788b05847a28ae842fa76c24
+  - enabled: 1
+    path: Assets/Scenes/BattleMap_Termopilas.unity
+    guid: 95ee616611a0f8148b7f1fcb106aab5d
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

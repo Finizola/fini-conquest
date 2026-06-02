@@ -1,0 +1,1060 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.4/staging' branch; Version is '6000.4.7f1 (f3c3c4248748) revision 15975364'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'pt' Physical Memory: 16217 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-leofi" at "2026-05-21T23:09:36.3775754Z"
+System  architecture: x64
+Process architecture: x64
+Date: 2026-05-21T23:09:36Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 25004, path: "C:/Program Files/Unity/Hub/Editor/6000.4.7f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              71dc4f64821141bb97e17aca5ffe01ed
+  Correlation Id:          928c9cc6356b63a2d654f78c5e9ca0b4
+  External correlation Id: 6701329052290637811
+  Machine Id:              q2os7U4+gqANsMO5ySD77TWyf70=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-leofi" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-leofi-notifications" at "2026-05-21T23:09:36.4182033Z"
+[Licensing::Module] Licensing Background thread has ended after 0.04s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.4.7f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker5
+-projectPath
+C:/Users/leofi/Documents/PROJETOS/fini conquest/finiconquest
+-logFile
+Logs/AssetImportWorker5.log
+-srvPort
+50993
+-licensingIpc
+LicenseClient-leofi
+-force-d3d12
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/leofi/Documents/PROJETOS/fini conquest/finiconquest
+C:/Users/leofi/Documents/PROJETOS/fini conquest/finiconquest
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [11236]  Target information:
+
+Player connection [11236]  * "[IP] 192.168.0.12 [Port] 0 [Flags] 2 [Guid] 2748378369 [EditorId] 2748378369 [Version] 1048832 [Id] WindowsEditor(7,Finizola) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11236] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [11236] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 4.38 ms, found 5 plugins.
+Initialize engine version: 6000.4.7f1 (f3c3c4248748)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/leofi/Documents/PROJETOS/fini conquest/finiconquest/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 5050 (ID=0x2d83)
+    Vendor:          NVIDIA
+    VRAM:            7911 MB
+    App VRAM Budget: 7143 MB
+    Driver:          32.0.15.9597
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.7f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56472
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001962 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.410 seconds
+Domain Reload Profiling: 890ms
+	BeginReloadAssembly (125ms)
+	RebuildCommonClasses (46ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (72ms)
+	LoadAllAssembliesAndSetupDomain (221ms)
+		LoadAssemblies (123ms)
+		AnalyzeDomain (211ms)
+			TypeCache.Refresh (210ms)
+				TypeCache.ScanAssembly (194ms)
+	FinalizeReload (412ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (47ms)
+			BeforeProcessingInitializeOnLoad (93ms)
+			ProcessInitializeOnLoadAttributes (113ms)
+			ProcessInitializeOnLoadMethodAttributes (80ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 322273-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly com.IvanMurzak.Unity.MCP.Editor.Tests.dll at Library/ScriptAssemblies/com.IvanMurzak.Unity.MCP.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly com.IvanMurzak.Unity.MCP.Tests.dll at Library/ScriptAssemblies/com.IvanMurzak.Unity.MCP.Tests.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly Extensions.Unity.PlayerPrefsEx.Editor.Tests.dll at Library/ScriptAssemblies/Extensions.Unity.PlayerPrefsEx.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Extensions.Unity.PlayerPrefsEx.Tests.dll at Library/ScriptAssemblies/Extensions.Unity.PlayerPrefsEx.Tests.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Animation.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Animation.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Aseprite.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Aseprite.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Common.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Common.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Psdimporter.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Psdimporter.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Sprite.Package.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Sprite.Package.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.SpriteShape.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.SpriteShape.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Tilemap.Package.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Tilemap.Package.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+<color=#ffaa00>warn:</color> [20:09:40:7643] <color=#B4FF32>[AI]</color> <color=#48C9B0><b>McpManagerClientHub</b></color> ConnectionManager[e7230bdd-63e3-4975-a042-b6155a215081] EnsureConnection Connection not available and auto-reconnect disabled for endpoint: /hub/mcp-server
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+com.IvanMurzak.Unity.MCP.Utils.UnityLogger:Log<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.FormattedLogValues,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>) (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Runtime/Logger/UnityLogger.cs:125)
+Microsoft.Extensions.Logging.Logger:<Log>g__LoggerLog|14_0<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.ILogger,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>,System.Collections.Generic.List`1<System.Exception>&,Microsoft.Extensions.Logging.FormattedLogValues&)
+Microsoft.Extensions.Logging.Logger:Log<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.FormattedLogValues,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>)
+Microsoft.Extensions.Logging.Logger`1<com.IvanMurzak.McpPlugin.McpManagerClientHub>:Microsoft.Extensions.Logging.ILogger.Log<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.FormattedLogValues,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>)
+Microsoft.Extensions.Logging.LoggerExtensions:Log (Microsoft.Extensions.Logging.ILogger,Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,System.Exception,string,object[])
+Microsoft.Extensions.Logging.LoggerExtensions:Log (Microsoft.Extensions.Logging.ILogger,Microsoft.Extensions.Logging.LogLevel,string,object[])
+Microsoft.Extensions.Logging.LoggerExtensions:LogWarning (Microsoft.Extensions.Logging.ILogger,string,object[])
+com.IvanMurzak.McpPlugin.ConnectionManager/<EnsureConnection>d__3:MoveNext ()
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<com.IvanMurzak.McpPlugin.ConnectionManager/<EnsureConnection>d__3> (com.IvanMurzak.McpPlugin.ConnectionManager/<EnsureConnection>d__3&)
+com.IvanMurzak.McpPlugin.ConnectionManager:EnsureConnection (System.Threading.CancellationToken)
+com.IvanMurzak.McpPlugin.ConnectionManager/<InvokeAsync>d__56`2<com.IvanMurzak.McpPlugin.Common.Model.RequestToolsUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData>:MoveNext ()
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<com.IvanMurzak.McpPlugin.Common.Model.ResponseData>:Start<com.IvanMurzak.McpPlugin.ConnectionManager/<InvokeAsync>d__56`2<com.IvanMurzak.McpPlugin.Common.Model.RequestToolsUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData>> (com.IvanMurzak.McpPlugin.ConnectionManager/<InvokeAsync>d__56`2<com.IvanMurzak.McpPlugin.Common.Model.RequestToolsUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData>&)
+com.IvanMurzak.McpPlugin.ConnectionManager:InvokeAsync<com.IvanMurzak.McpPlugin.Common.Model.RequestToolsUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData> (string,com.IvanMurzak.McpPlugin.Common.Model.RequestToolsUpdated,System.Threading.CancellationToken)
+com.IvanMurzak.McpPlugin.McpManagerClientHub:NotifyAboutUpdatedTools (com.IvanMurzak.McpPlugin.Common.Model.RequestToolsUpdated,System.Threading.CancellationToken)
+com.IvanMurzak.McpPlugin.McpManagerClientHub:NotifyAboutUpdatedTools (com.IvanMurzak.McpPlugin.Common.Model.RequestToolsUpdated)
+com.IvanMurzak.McpPlugin.McpPlugin/<<-ctor>b__29_4>d:MoveNext ()
+System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start<com.IvanMurzak.McpPlugin.McpPlugin/<<-ctor>b__29_4>d> (com.IvanMurzak.McpPlugin.McpPlugin/<<-ctor>b__29_4>d&)
+com.IvanMurzak.McpPlugin.McpPlugin:<.ctor>b__29_4 (R3.Unit)
+R3.AnonymousObserver`1<R3.Unit>:OnNextCore (R3.Unit)
+R3.Observer`1<R3.Unit>:OnNext (R3.Unit)
+R3.ThrottleFirst`1/_ThrottleFirst<R3.Unit>:OnNextCore (R3.Unit)
+R3.Observer`1<R3.Unit>:OnNext (R3.Unit)
+R3.Subject`1<R3.Unit>:OnNext (R3.Unit)
+com.IvanMurzak.McpPlugin.McpToolManager:SetToolEnabled (string,bool)
+com.IvanMurzak.Unity.MCP.UnityMcpPlugin:ApplyConfigToMcpPlugin (com.IvanMurzak.McpPlugin.IMcpPlugin) (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Runtime/UnityMcpPlugin.Build.cs:202)
+com.IvanMurzak.Unity.MCP.UnityMcpPluginEditor:BuildMcpPluginIfNeeded () (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Editor/Scripts/UnityMcpPluginEditor.Build.cs:60)
+com.IvanMurzak.Unity.MCP.Editor.Startup:.cctor () (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Editor/Scripts/Startup.cs:28)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+
+(Filename: ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Runtime/UnityMcpPlugin.Build.cs Line: 202)
+
+<color=#ffaa00>warn:</color> [20:09:40:7787] <color=#B4FF32>[AI]</color> <color=#48C9B0><b>McpManagerClientHub</b></color> ConnectionManager[e7230bdd-63e3-4975-a042-b6155a215081] EnsureConnection Connection not available and auto-reconnect disabled for endpoint: /hub/mcp-server
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+com.IvanMurzak.Unity.MCP.Utils.UnityLogger:Log<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.FormattedLogValues,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>) (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Runtime/Logger/UnityLogger.cs:125)
+Microsoft.Extensions.Logging.Logger:<Log>g__LoggerLog|14_0<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.ILogger,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>,System.Collections.Generic.List`1<System.Exception>&,Microsoft.Extensions.Logging.FormattedLogValues&)
+Microsoft.Extensions.Logging.Logger:Log<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.FormattedLogValues,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>)
+Microsoft.Extensions.Logging.Logger`1<com.IvanMurzak.McpPlugin.McpManagerClientHub>:Microsoft.Extensions.Logging.ILogger.Log<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.FormattedLogValues,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>)
+Microsoft.Extensions.Logging.LoggerExtensions:Log (Microsoft.Extensions.Logging.ILogger,Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,System.Exception,string,object[])
+Microsoft.Extensions.Logging.LoggerExtensions:Log (Microsoft.Extensions.Logging.ILogger,Microsoft.Extensions.Logging.LogLevel,string,object[])
+Microsoft.Extensions.Logging.LoggerExtensions:LogWarning (Microsoft.Extensions.Logging.ILogger,string,object[])
+com.IvanMurzak.McpPlugin.ConnectionManager/<EnsureConnection>d__3:MoveNext ()
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<com.IvanMurzak.McpPlugin.ConnectionManager/<EnsureConnection>d__3> (com.IvanMurzak.McpPlugin.ConnectionManager/<EnsureConnection>d__3&)
+com.IvanMurzak.McpPlugin.ConnectionManager:EnsureConnection (System.Threading.CancellationToken)
+com.IvanMurzak.McpPlugin.ConnectionManager/<InvokeAsync>d__56`2<com.IvanMurzak.McpPlugin.Common.Model.RequestPromptsUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData>:MoveNext ()
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<com.IvanMurzak.McpPlugin.Common.Model.ResponseData>:Start<com.IvanMurzak.McpPlugin.ConnectionManager/<InvokeAsync>d__56`2<com.IvanMurzak.McpPlugin.Common.Model.RequestPromptsUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData>> (com.IvanMurzak.McpPlugin.ConnectionManager/<InvokeAsync>d__56`2<com.IvanMurzak.McpPlugin.Common.Model.RequestPromptsUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData>&)
+com.IvanMurzak.McpPlugin.ConnectionManager:InvokeAsync<com.IvanMurzak.McpPlugin.Common.Model.RequestPromptsUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData> (string,com.IvanMurzak.McpPlugin.Common.Model.RequestPromptsUpdated,System.Threading.CancellationToken)
+com.IvanMurzak.McpPlugin.McpManagerClientHub:NotifyAboutUpdatedPrompts (com.IvanMurzak.McpPlugin.Common.Model.RequestPromptsUpdated,System.Threading.CancellationToken)
+com.IvanMurzak.McpPlugin.McpManagerClientHub:NotifyAboutUpdatedPrompts (com.IvanMurzak.McpPlugin.Common.Model.RequestPromptsUpdated)
+com.IvanMurzak.McpPlugin.McpPlugin/<<-ctor>b__29_5>d:MoveNext ()
+System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start<com.IvanMurzak.McpPlugin.McpPlugin/<<-ctor>b__29_5>d> (com.IvanMurzak.McpPlugin.McpPlugin/<<-ctor>b__29_5>d&)
+com.IvanMurzak.McpPlugin.McpPlugin:<.ctor>b__29_5 (R3.Unit)
+R3.AnonymousObserver`1<R3.Unit>:OnNextCore (R3.Unit)
+R3.Observer`1<R3.Unit>:OnNext (R3.Unit)
+R3.ThrottleFirst`1/_ThrottleFirst<R3.Unit>:OnNextCore (R3.Unit)
+R3.Observer`1<R3.Unit>:OnNext (R3.Unit)
+R3.Subject`1<R3.Unit>:OnNext (R3.Unit)
+com.IvanMurzak.McpPlugin.McpPromptManager:SetPromptEnabled (string,bool)
+com.IvanMurzak.Unity.MCP.UnityMcpPlugin:ApplyConfigToMcpPlugin (com.IvanMurzak.McpPlugin.IMcpPlugin) (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Runtime/UnityMcpPlugin.Build.cs:217)
+com.IvanMurzak.Unity.MCP.UnityMcpPluginEditor:BuildMcpPluginIfNeeded () (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Editor/Scripts/UnityMcpPluginEditor.Build.cs:60)
+com.IvanMurzak.Unity.MCP.Editor.Startup:.cctor () (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Editor/Scripts/Startup.cs:28)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+
+(Filename: ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Runtime/UnityMcpPlugin.Build.cs Line: 217)
+
+<color=#ffaa00>warn:</color> [20:09:40:7812] <color=#B4FF32>[AI]</color> <color=#48C9B0><b>McpManagerClientHub</b></color> ConnectionManager[e7230bdd-63e3-4975-a042-b6155a215081] EnsureConnection Connection not available and auto-reconnect disabled for endpoint: /hub/mcp-server
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+com.IvanMurzak.Unity.MCP.Utils.UnityLogger:Log<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.FormattedLogValues,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>) (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Runtime/Logger/UnityLogger.cs:125)
+Microsoft.Extensions.Logging.Logger:<Log>g__LoggerLog|14_0<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.ILogger,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>,System.Collections.Generic.List`1<System.Exception>&,Microsoft.Extensions.Logging.FormattedLogValues&)
+Microsoft.Extensions.Logging.Logger:Log<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.FormattedLogValues,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>)
+Microsoft.Extensions.Logging.Logger`1<com.IvanMurzak.McpPlugin.McpManagerClientHub>:Microsoft.Extensions.Logging.ILogger.Log<Microsoft.Extensions.Logging.FormattedLogValues> (Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,Microsoft.Extensions.Logging.FormattedLogValues,System.Exception,System.Func`3<Microsoft.Extensions.Logging.FormattedLogValues, System.Exception, string>)
+Microsoft.Extensions.Logging.LoggerExtensions:Log (Microsoft.Extensions.Logging.ILogger,Microsoft.Extensions.Logging.LogLevel,Microsoft.Extensions.Logging.EventId,System.Exception,string,object[])
+Microsoft.Extensions.Logging.LoggerExtensions:Log (Microsoft.Extensions.Logging.ILogger,Microsoft.Extensions.Logging.LogLevel,string,object[])
+Microsoft.Extensions.Logging.LoggerExtensions:LogWarning (Microsoft.Extensions.Logging.ILogger,string,object[])
+com.IvanMurzak.McpPlugin.ConnectionManager/<EnsureConnection>d__3:MoveNext ()
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<bool>:Start<com.IvanMurzak.McpPlugin.ConnectionManager/<EnsureConnection>d__3> (com.IvanMurzak.McpPlugin.ConnectionManager/<EnsureConnection>d__3&)
+com.IvanMurzak.McpPlugin.ConnectionManager:EnsureConnection (System.Threading.CancellationToken)
+com.IvanMurzak.McpPlugin.ConnectionManager/<InvokeAsync>d__56`2<com.IvanMurzak.McpPlugin.Common.Model.RequestResourcesUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData>:MoveNext ()
+System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1<com.IvanMurzak.McpPlugin.Common.Model.ResponseData>:Start<com.IvanMurzak.McpPlugin.ConnectionManager/<InvokeAsync>d__56`2<com.IvanMurzak.McpPlugin.Common.Model.RequestResourcesUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData>> (com.IvanMurzak.McpPlugin.ConnectionManager/<InvokeAsync>d__56`2<com.IvanMurzak.McpPlugin.Common.Model.RequestResourcesUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData>&)
+com.IvanMurzak.McpPlugin.ConnectionManager:InvokeAsync<com.IvanMurzak.McpPlugin.Common.Model.RequestResourcesUpdated, com.IvanMurzak.McpPlugin.Common.Model.ResponseData> (string,com.IvanMurzak.McpPlugin.Common.Model.RequestResourcesUpdated,System.Threading.CancellationToken)
+com.IvanMurzak.McpPlugin.McpManagerClientHub:NotifyAboutUpdatedResources (com.IvanMurzak.McpPlugin.Common.Model.RequestResourcesUpdated,System.Threading.CancellationToken)
+com.IvanMurzak.McpPlugin.McpManagerClientHub:NotifyAboutUpdatedResources (com.IvanMurzak.McpPlugin.Common.Model.RequestResourcesUpdated)
+com.IvanMurzak.McpPlugin.McpPlugin/<<-ctor>b__29_6>d:MoveNext ()
+System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start<com.IvanMurzak.McpPlugin.McpPlugin/<<-ctor>b__29_6>d> (com.IvanMurzak.McpPlugin.McpPlugin/<<-ctor>b__29_6>d&)
+com.IvanMurzak.McpPlugin.McpPlugin:<.ctor>b__29_6 (R3.Unit)
+R3.AnonymousObserver`1<R3.Unit>:OnNextCore (R3.Unit)
+R3.Observer`1<R3.Unit>:OnNext (R3.Unit)
+R3.ThrottleFirst`1/_ThrottleFirst<R3.Unit>:OnNextCore (R3.Unit)
+R3.Observer`1<R3.Unit>:OnNext (R3.Unit)
+R3.Subject`1<R3.Unit>:OnNext (R3.Unit)
+com.IvanMurzak.McpPlugin.McpResourceManager:SetResourceEnabled (string,bool)
+com.IvanMurzak.Unity.MCP.UnityMcpPlugin:ApplyConfigToMcpPlugin (com.IvanMurzak.McpPlugin.IMcpPlugin) (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Runtime/UnityMcpPlugin.Build.cs:231)
+com.IvanMurzak.Unity.MCP.UnityMcpPluginEditor:BuildMcpPluginIfNeeded () (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Editor/Scripts/UnityMcpPluginEditor.Build.cs:60)
+com.IvanMurzak.Unity.MCP.Editor.Startup:.cctor () (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Editor/Scripts/Startup.cs:28)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+
+(Filename: ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Runtime/UnityMcpPlugin.Build.cs Line: 231)
+
+The project path contains spaces, which may cause issues during usage of AI Game Developer. Please consider the move the project to a folder without spaces.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+com.IvanMurzak.Unity.MCP.Editor.Startup:.cctor () (at ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Editor/Scripts/Startup.cs:32)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+
+(Filename: ./Library/PackageCache/com.ivanmurzak.unity.mcp@be77902cb8e6/Editor/Scripts/Startup.cs Line: 32)
+
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.428 seconds
+Domain Reload Profiling: 2666ms
+	BeginReloadAssembly (200ms)
+		DisableScriptedObjects (5ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (94ms)
+	LoadAllAssembliesAndSetupDomain (893ms)
+		LoadAssemblies (507ms)
+		AnalyzeDomain (502ms)
+			TypeCache.Refresh (379ms)
+				TypeCache.ScanAssembly (353ms)
+			BuildScriptInfoCaches (109ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (1428ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (173ms)
+			ProcessInitializeOnLoadAttributes (883ms)
+			ProcessInitializeOnLoadMethodAttributes (150ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 2.13 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7849 unused Assets / (6.2 MB). Loaded Objects now: 8635.
+Memory consumption went from 170.6 MB to 164.4 MB.
+Total: 87.038300 ms (FindLiveObjects: 0.647800 ms CreateObjectMapping: 0.582700 ms MarkObjects: 81.876100 ms  DeleteObjects: 3.927500 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 992146.879748 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Meat/Meat Resource/Meat Resource.png
+  importAddress: Guid(fcd7e3998c5220044b9b3b51d09f9f37) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Meat/Meat Resource/Meat Resource.png using Guid(fcd7e3998c5220044b9b3b51d09f9f37) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '656bb1c358383b231237804aca13bf55') in 0.1075919 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=efdf8e2a63cfca06d67991d2d96eacd4 DependenciesID=a7dbeb0be3e04e7580557ba052707ec4 StaticDependenciesID=caf66e1b7927c58b49dab2f93b8c6d93 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Gold/Gold Stones/Gold Stone 3_Highlight.png
+  importAddress: Guid(2e9fd46f6655e8343b98ac3729b74097) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Gold/Gold Stones/Gold Stone 3_Highlight.png using Guid(2e9fd46f6655e8343b98ac3729b74097) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '2b2ad3d3c7d412bd8080e51423a8d2b3') in 0.0269652 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=829be1174f0a7b85f3fab466fa4b98ec DependenciesID=baad81d7f93d674c3559fdf11db14c6b StaticDependenciesID=e6e39b410931392c85beccd83b1cae3d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Lancer/Lancer_Up_Attack.png
+  importAddress: Guid(2c851b7d507f8bc488fcd9f06c992072) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Lancer/Lancer_Up_Attack.png using Guid(2c851b7d507f8bc488fcd9f06c992072) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '43bb1c7adfb9f500f9611620b209ff9e') in 0.0202181 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=970af78b5ab3db4a4985175a1d60c9f3 DependenciesID=4dd7b401ca9af0d59948870f62f67b3b StaticDependenciesID=81dacc24f811776b8cf27f50d8e3e4a4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Buildings/Yellow Buildings/Castle.png
+  importAddress: Guid(175ab241534d6db439ccfcf6a3673f95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Buildings/Yellow Buildings/Castle.png using Guid(175ab241534d6db439ccfcf6a3673f95) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '5d47a3fa564e059935bd85cea3bcfa1f') in 0.0177733 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b849ae6e0c50df0efa33956705fb75a DependenciesID=bafe9960e92b302a512ac3fc23dbe2b4 StaticDependenciesID=0bc7ef69ebf03c262b94fc82a258f4eb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_08.png
+  importAddress: Guid(cdbdc1187b7bd07458565d0999976b49) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_08.png using Guid(cdbdc1187b7bd07458565d0999976b49) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '554bd592900bde36806a595f78247482') in 0.0195294 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1bf771198300de8ababad3753ba81394 DependenciesID=a070996b32048bf1d3492cdf5035e53d StaticDependenciesID=10804c198b806b65d439bb74f60013a9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Pawn/Pawn_Idle Pickaxe.png
+  importAddress: Guid(42a43454272d5ca40b10a9e205f0c3f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Pawn/Pawn_Idle Pickaxe.png using Guid(42a43454272d5ca40b10a9e205f0c3f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'e6dce7998c029b3c760f37feae1dc616') in 0.09822 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fcda76638ac196e1ddfb19640e23bc36 DependenciesID=d0a2c4d0c589115299e2da6801685863 StaticDependenciesID=87cc6b1a4ab8048263973463f9be8498 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Lancer/Lancer_DownRight_Attack.png
+  importAddress: Guid(031b51913795c4948a84610b1f973fc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Lancer/Lancer_DownRight_Attack.png using Guid(031b51913795c4948a84610b1f973fc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b1db19df4bff99379323bdfe5514df69') in 0.0176955 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb89531ebeadf3b9b6962bcf57eb03b2 DependenciesID=e8a7bd343c2dcf4215dfcf8195f04727 StaticDependenciesID=561e23eec1349ab0e38c827650ab8d5d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Papers/SpecialPaper.png
+  importAddress: Guid(3c445dd234cd1c94d927524857b5b9cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Papers/SpecialPaper.png using Guid(3c445dd234cd1c94d927524857b5b9cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b86df19d3a521b81a512b6d990256ae7') in 0.0365797 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d318c8229a6fe73c609ced2efe5c17c8 DependenciesID=f2ed849bcc7545266c4af33e7a311701 StaticDependenciesID=b7b959512e5e0350be0c053e173ee7b6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Pawn/Pawn_Interact Axe.png
+  importAddress: Guid(49a4546e88dc5c44db3661c7a1e9cd32) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Pawn/Pawn_Interact Axe.png using Guid(49a4546e88dc5c44db3661c7a1e9cd32) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'a837df2e8a45208770d5685e58d0758f') in 0.0294182 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=db657b8ae1de17587fc5872018dc316e DependenciesID=050eb2232b495f9ea1bf6c36db93cc82 StaticDependenciesID=8a4273930f7cb91c63d7817bfcc26370 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Lancer/Lancer_Up_Attack.png
+  importAddress: Guid(65e0638d3f8fa9d4a84ebaff46194cfa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Lancer/Lancer_Up_Attack.png using Guid(65e0638d3f8fa9d4a84ebaff46194cfa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'fd9cbf5312650b88411dbb7da2c75c2a') in 0.0118778 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e64bafd45b0dc20e2b453507d2c950b2 DependenciesID=7573491daaf2c29f0d205179396c3a78 StaticDependenciesID=502164583ced1d85bf544afe04f33d6b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Gold/Gold Stones/Gold Stone 5.png
+  importAddress: Guid(8e993ee955d2db744a49040f2d1b7aab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Gold/Gold Stones/Gold Stone 5.png using Guid(8e993ee955d2db744a49040f2d1b7aab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '79cab278b15c9f10958678b0ab0bc2c3') in 0.0124813 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e7005fa629b3be1c8a4ffa271504b3a6 DependenciesID=40cc8840027e0224b69c066155168c22 StaticDependenciesID=0897a1bc4b97fc402149a9bc60640e4a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Buildings/Purple Buildings/Barracks.png
+  importAddress: Guid(d06d516b095e6ec4e8615639740d0c0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Buildings/Purple Buildings/Barracks.png using Guid(d06d516b095e6ec4e8615639740d0c0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '8695c22d96abd3a3ca1a170417f5f076') in 0.0118252 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e0640f3014543076392bb8cc7fb33261 DependenciesID=2d461c0757801ed71a037c3bb8821795 StaticDependenciesID=ffc1eb426837c474fda8035e7069f951 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Particle FX/Dust_02.png
+  importAddress: Guid(702c29ecdc438bb4b8f81f82cdb754d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Particle FX/Dust_02.png using Guid(702c29ecdc438bb4b8f81f82cdb754d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '26cc3f4adc2af37a0db19d0e1467dde7') in 0.1255659 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=933114e9eb2a61d94873153ca9b9d832 DependenciesID=4f92949b33ab4f625935ad24ab897e66 StaticDependenciesID=ff1cf5dcd2084389a3d678ec1a193dba 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 41
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Decorations/Rubber Duck/Rubber Duck.aseprite
+  importAddress: Guid(14d705d059bdba24bab2588237a67c2b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Decorations/Rubber Duck/Rubber Duck.aseprite using Guid(14d705d059bdba24bab2588237a67c2b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '6045dcd17ca0bd3cac40ef2e2b880cf1') in 0.3702817 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=12287700cbaf3bbbea6694116fe57256 DependenciesID=f66ad6d701976a1af47e19a90210cb51 StaticDependenciesID=41aefafdacab7afc63ab2d8489ef486b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Lancer/Lancer_Up_Attack.png
+  importAddress: Guid(a56ac2720da709948af57bd7a98fab1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Lancer/Lancer_Up_Attack.png using Guid(a56ac2720da709948af57bd7a98fab1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '7d7761130b91983936452db6499bd3e2') in 0.0160202 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=547a9da27d0218aac32fa0fc9e211991 DependenciesID=f0362710fd5ba72f2ec43d925211a910 StaticDependenciesID=7cd7e034bd91c44d9bd1aad7513536e8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Pawn/Pawn_Run Meat.png
+  importAddress: Guid(b27e13511fb723047897ddb75aeaaa71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Pawn/Pawn_Run Meat.png using Guid(b27e13511fb723047897ddb75aeaaa71) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '12cf159b27ed5c14a9fe122232b8a69b') in 0.0275295 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c3ca854ebbbdcbd7d958c7441d2fb22 DependenciesID=3f99f8432157f1cebe8ffb941d992acc StaticDependenciesID=70ff3f1ab7ebc73ac3674e05f20b5928 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Buttons/TinySquareBlueButton.png
+  importAddress: Guid(96a88ec68db86b14dbda4cb7d976e41f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Buttons/TinySquareBlueButton.png using Guid(96a88ec68db86b14dbda4cb7d976e41f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '97645079589fef48ee01a37e6f56f153') in 0.0083224 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=47dbfabaeef2ecb4f169bbeca6156019 DependenciesID=5e4565618dc58028ee0b2cf8efffe45d StaticDependenciesID=d11f6fd43940f413b1c9e051f749c033 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Icons/Icon_06.png
+  importAddress: Guid(4d4cbfce46dbd7d40b7f2bb26c64677b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Icons/Icon_06.png using Guid(4d4cbfce46dbd7d40b7f2bb26c64677b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '37ef5086481a077d594f8fbb5db02ef4') in 0.009512 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a7c8f520dd09f7c6f835552f1721f3bf DependenciesID=3a4db4eecfb141f3f56aa4d436ca2f42 StaticDependenciesID=095ed9206347471136e5455ffa94bdc0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Pawn/Pawn_Idle Meat.png
+  importAddress: Guid(90208f32be275784cb16f957b37ac52e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Pawn/Pawn_Idle Meat.png using Guid(90208f32be275784cb16f957b37ac52e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd3cd10b0f246a4b3dc9f93551c2e7914') in 0.0283727 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=877225d079a10fe130b4fd64253f78b9 DependenciesID=be040134076dc0fda3d860cad04e5cd9 StaticDependenciesID=6f024182b50c56fb4977be787737f611 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_03.png
+  importAddress: Guid(ab6d76bffd64823469dfb3ef8b41a5cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_03.png using Guid(ab6d76bffd64823469dfb3ef8b41a5cc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '6915986f6f8b30e5a64651569136efd0') in 0.0080951 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=05f8b55aaccdf937749f9fc426840801 DependenciesID=165cebfd1a3a6ae966d62eaa212a3ce9 StaticDependenciesID=b04af9bae48cc0d80bfbfd9148aea3d3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Lancer/Lancer_Right_Defence.png
+  importAddress: Guid(4550b610a3421ac4da6a2fa974f53261) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Lancer/Lancer_Right_Defence.png using Guid(4550b610a3421ac4da6a2fa974f53261) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '0a36efbdd632c25ab9f47d1e76de2841') in 0.0260273 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d14d74502a16d7fabef9fe81cabe2028 DependenciesID=6689f7c569d71529d9fb46b5ca8d02a8 StaticDependenciesID=8f91742e0d76ac67a3a4eef20d7d3168 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Warrior/Warrior_Attack1.png
+  importAddress: Guid(96341cda7c3eb8744893a335500524bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Warrior/Warrior_Attack1.png using Guid(96341cda7c3eb8744893a335500524bf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '2add89c0684e4b01e106c940124c3daf') in 0.0433427 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8218139cccbfba1985abbf9a8be2e223 DependenciesID=034ef4c8bfdf71c9c05e0f20da7c5881 StaticDependenciesID=150edfc9f0c49e2fd1ce897f238c026f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Gold/Gold Stones/Gold Stone 4_Highlight.png
+  importAddress: Guid(cb23ed3af51d0994da2cd7c152ba7d29) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Gold/Gold Stones/Gold Stone 4_Highlight.png using Guid(cb23ed3af51d0994da2cd7c152ba7d29) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'babb9eb5a2c56bac5b00644aafb26a01') in 0.0203804 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4903968a82c297a762ecac5a763ab9c7 DependenciesID=3e76e48076f2d3a7c8556b2fb79fba27 StaticDependenciesID=9f4482cca79fe6ff4ee9066bd7286f35 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Gold/Gold Stones/Gold Stone 4.png
+  importAddress: Guid(35c977aa7091e244a91821ff6e4dbeb7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Gold/Gold Stones/Gold Stone 4.png using Guid(35c977aa7091e244a91821ff6e4dbeb7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'cf353f722085a23f4f891474609870cd') in 0.0112999 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb5c9d55fa54107e9258d4f1cafc62e4 DependenciesID=5f457273bc9c5e6a5be88dba077c409a StaticDependenciesID=5b92e0c71bc2512630f194c461c661a9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Icons/Icon_12.png
+  importAddress: Guid(38a13fa044604d441bf3f04c61721927) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Icons/Icon_12.png using Guid(38a13fa044604d441bf3f04c61721927) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '9649b1d9723c1bbb2b8737e270399ac4') in 0.0150743 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7ac7d7f62a0801f828d9aa16986b8b43 DependenciesID=4313b81c5c00767fa89e5732bab3fb5f StaticDependenciesID=8cdbfcfef7b841b66527997e57eabc60 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_21.png
+  importAddress: Guid(a98a4e9552b10b64ea9be6452fdfb554) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_21.png using Guid(a98a4e9552b10b64ea9be6452fdfb554) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f0a2f43205e1576e85a2470e23555945') in 0.0153398 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3c102544b1c4ed8520d045c70ce8b950 DependenciesID=52c706f9dca5bbfc2139a4d4e44a3663 StaticDependenciesID=b699365010076d87917b13da4771ed6d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Lancer/Lancer_DownRight_Attack.png
+  importAddress: Guid(b78d00530d70ed147a67e2952abf1c38) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Lancer/Lancer_DownRight_Attack.png using Guid(b78d00530d70ed147a67e2952abf1c38) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '0839d4b0816c4910a01bf0e50e0d36ac') in 0.0184841 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d18222f4888cb194bbe629168c83b9bf DependenciesID=d902fee158266c31917119eb985ee084 StaticDependenciesID=d67728b11fb4099cc5079deb7daca419 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Run Knife.png
+  importAddress: Guid(5ebb8382fba49bb49a3999d5d275130f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Run Knife.png using Guid(5ebb8382fba49bb49a3999d5d275130f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'bc956d5a07f81117a4cba995a689f3e3') in 0.0343236 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2aa4cacc12477a9130df49620eeba690 DependenciesID=8faff2e99db5fe28a0e93e99b67de427 StaticDependenciesID=95c873c0c6500b18446918e0b4c6c574 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Archer/Archer_Run.png
+  importAddress: Guid(eaae08b25c0e4a04d953fa3272e9fa45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Archer/Archer_Run.png using Guid(eaae08b25c0e4a04d953fa3272e9fa45) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'da7b842c660710f239322c44f8606e35') in 0.0224791 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0bc60a5f7ca16be8b3699c822c667681 DependenciesID=886e19e94a963691c9d1c1ea7c59e6ed StaticDependenciesID=4f946324e6dfec865e46170fc7ade63c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Monk/Run.png
+  importAddress: Guid(1fd7dad83aa79794f82862c23034d601) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Monk/Run.png using Guid(1fd7dad83aa79794f82862c23034d601) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '2f5f086484e4b74277ccf48119255ae8') in 0.0208275 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=14b78cd34c40b6db4f2ab59583c70f85 DependenciesID=8156a5bab55a9715b707856f24237747 StaticDependenciesID=9919cead6cfbf19a3c593dd6b9950ac8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Lancer/Lancer_UpRight_Attack.png
+  importAddress: Guid(2b369659dcd0c51449e7545c122119d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Lancer/Lancer_UpRight_Attack.png using Guid(2b369659dcd0c51449e7545c122119d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd044c8471956f14c794db8f33ba5b4e9') in 0.0181941 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f82aa8f52e46f26af923dfbaa9820d66 DependenciesID=3b377a7db8c133d80a6eec05afb13ec3 StaticDependenciesID=80945a55465f2b514d1ad8db1db4dfe0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Lancer/Lancer_Up_Defence.png
+  importAddress: Guid(d907b305681d1aa4788abb4a6d1cd25c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Lancer/Lancer_Up_Defence.png using Guid(d907b305681d1aa4788abb4a6d1cd25c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f366e50032b04878ee8422e321eaa343') in 0.0238803 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=307e0d142beb753150c72024e2c0e62c DependenciesID=405dad18297df3d39e48b24740f80fb2 StaticDependenciesID=df3b58320d55f30463b50d045ad1a62d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_09.png
+  importAddress: Guid(81abdaec4ab98174f83df554ea37ce75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_09.png using Guid(81abdaec4ab98174f83df554ea37ce75) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'ec6634cbaa995f691a0e3cb735c3ac11') in 0.0107735 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2752f9c85543b2a512c944900ae75ea8 DependenciesID=42298cb57e2670d9e020b2f9c1c504de StaticDependenciesID=63b497d8e4f2286a19daaee1a4a7a51b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Lancer/Lancer_Run.png
+  importAddress: Guid(6cd806202bf673448bb8bd12904f4131) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Lancer/Lancer_Run.png using Guid(6cd806202bf673448bb8bd12904f4131) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '205348ff12493f2c5fbff595dacf6f71') in 0.0251063 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f234df26cd319fdf5a9c266d1366a9d0 DependenciesID=fc64e4eac91940edf978637ae4a7ea03 StaticDependenciesID=c2d0f6a294b4b7a0f9d79dcaedc790de 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Pawn/Pawn_Run Knife.png
+  importAddress: Guid(999e8c014c102064c8fbe8fd912b10f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Pawn/Pawn_Run Knife.png using Guid(999e8c014c102064c8fbe8fd912b10f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'cdc2deed9664bb285055f63be1fabd93') in 0.0215453 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=06ae7a7c5e6ccf967c9d58e8bad3cef4 DependenciesID=fb9f6652f1f04d4c81837ec9a2fa6124 StaticDependenciesID=5a9f7b2a1673c3abf8cdb283e4dcf57e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Pawn/Pawn_Idle Meat.png
+  importAddress: Guid(4298338ffae7da5438c5129f2cfc30b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Pawn/Pawn_Idle Meat.png using Guid(4298338ffae7da5438c5129f2cfc30b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '3858f944bd78f6c8f2b28a23a19f700a') in 0.0223045 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9136b1e807072d1fed5133e6736a4f1e DependenciesID=367c043920fccbfa515794143871a3ef StaticDependenciesID=7f3396ae63cde10203a524a95ff02e5c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Buttons/SmallRedSquareButton_Regular.png
+  importAddress: Guid(50d6d7a5de652bb4495a8960f2ee311c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Buttons/SmallRedSquareButton_Regular.png using Guid(50d6d7a5de652bb4495a8960f2ee311c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '3fedc97c4b731d0a3f60e6567c49a97e') in 0.0093585 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0462257f9d2749e806bf589405b419dd DependenciesID=1f5c345746e83b9fb47adcb2aa34dc0e StaticDependenciesID=fe8d5c57831d8f5cdb57f55bdd84510b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_23.png
+  importAddress: Guid(fe8a9b599d2ef4542a5b5fb8a6489cef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_23.png using Guid(fe8a9b599d2ef4542a5b5fb8a6489cef) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '5bd1bf0843fcf77267fad209669b2e04') in 0.0090089 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=617990ff9d71e177f081e65593dc6a24 DependenciesID=b02fbf80a814ab1d3a28e4d1f2c321e8 StaticDependenciesID=4a52ee2bc99ca6ae969ebac4bf2244d9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Monk/Idle.png
+  importAddress: Guid(03f82d8b4fb620c46a0187d2e30b4d22) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Monk/Idle.png using Guid(03f82d8b4fb620c46a0187d2e30b4d22) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '69744be266d844d3b99f0d226a85b895') in 0.0235018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7847d3e8ac1668cebfa8be4ad9523f6f DependenciesID=217b1573d139dd42aa442530095d871b StaticDependenciesID=00a183044426957b777a9cf85668fb91 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Monk/Run.png
+  importAddress: Guid(341615e9f120bfd4c87dfcf1125f8bb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Monk/Run.png using Guid(341615e9f120bfd4c87dfcf1125f8bb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'bfdbfa3165912fe1295dfc31c08bd057') in 0.014091 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b2e949d526b58b71f8c7a1641d78d8fc DependenciesID=425101f3d84ff6bbd119c6ce12b2526b StaticDependenciesID=bdaf3a7e4e3c10e233c7ee48ba6d4fda 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Pawn/Pawn_Run Meat.png
+  importAddress: Guid(1ed2f8d54ab603940a97c5838bb8126d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Pawn/Pawn_Run Meat.png using Guid(1ed2f8d54ab603940a97c5838bb8126d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd7c63d2d0bc0146e74e078dd8dc4b6ec') in 0.0204232 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9334334a2b885042ef8e1a16b2258d5 DependenciesID=31486fa3081c67462fe6fa1872efda42 StaticDependenciesID=2deae1ee04d0a0e2af8417b581af5d19 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Particle FX/Fire_03.png
+  importAddress: Guid(4faa751272daa994e9e2a9e90ab75299) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Particle FX/Fire_03.png using Guid(4faa751272daa994e9e2a9e90ab75299) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '629be5290bfc74e2c41b458aff6610c3') in 0.506053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dd239ec4f7df4c3c7cacabb4eb8bf8c5 DependenciesID=4ef74cb207bc90d7b9b1a51a6678aaf5 StaticDependenciesID=33b78f924d9739cfae129405ed104e42 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 35
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Interact Hammer.png
+  importAddress: Guid(f2078c8f2fb0e92499ca077cdf041692) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Interact Hammer.png using Guid(f2078c8f2fb0e92499ca077cdf041692) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'cf0158f9d79bc734b11e9bee8001589f') in 0.018439 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ba02098864baceefc2a7fae2d2f3718f DependenciesID=364c19c8e13c2c90a7de32083c896608 StaticDependenciesID=30bc49ac5ac07757a97736c01b7f6eab 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Particle FX/Explosion_02.png
+  importAddress: Guid(4cd96319546294d4a8a46f4ffe94af52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Particle FX/Explosion_02.png using Guid(4cd96319546294d4a8a46f4ffe94af52) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '60258e3de2b2f071ced27ab3485ad187') in 0.2500215 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c4b27aafff40c19d23b6ba7176bdcc3 DependenciesID=4f384af1b6b4c14d04c34e5501c1a590 StaticDependenciesID=03dfd77bcdf91fa33b5b35e5e94e27b6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 103
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Buttons/TinyRoundBlueButton.png
+  importAddress: Guid(4889c8523021221449f784763fc23431) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Buttons/TinyRoundBlueButton.png using Guid(4889c8523021221449f784763fc23431) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '30179dc0e3627d688f5b885ab2e8b353') in 0.0082965 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b060c696b91d073eb9e05c783d05b96c DependenciesID=f0233cffd209edfc7f7809c033f0b6d5 StaticDependenciesID=511a65e3a3daf01eedb94f6e74561616 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Warrior/Warrior_Guard.png
+  importAddress: Guid(180c792f07f407a4a9bc4332cef960fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Warrior/Warrior_Guard.png using Guid(180c792f07f407a4a9bc4332cef960fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '567e9b82b624cb81e5953fb2be3e668b') in 0.0215672 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a266bdc472578ef2c7506ea8a9d1a82 DependenciesID=7c26dc6ee1312f81a00eef52f4d5ff15 StaticDependenciesID=8577e27814f739a7094b6d9a0fb8d187 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Warrior/Warrior_Attack2.png
+  importAddress: Guid(3e9f77ee8897d604f9abe68e811a13e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Warrior/Warrior_Attack2.png using Guid(3e9f77ee8897d604f9abe68e811a13e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '524e0f9dac8a2b8053354d1ec3155501') in 0.0254979 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fd9b1a23a65c04c6a3fd1d8e47b1fbd3 DependenciesID=6473e7c640a4720da32091b27670f846 StaticDependenciesID=97b92f81b28c475c41cad76a04dcbf45 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Monk/Heal.png
+  importAddress: Guid(d43c9816e8dcd5a42b35c978b7b45d19) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Monk/Heal.png using Guid(d43c9816e8dcd5a42b35c978b7b45d19) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '5f280ec3d927e34f91467df29ede7f32') in 0.075607 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ce8f8cbea5e922ab205b483d08ee986 DependenciesID=9b104fdb9fe66ee7fed93b5c0c7ea6e5 StaticDependenciesID=2c970ae3d9317acfa970eb6faaa49106 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 39
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Lancer/Lancer_Idle.png
+  importAddress: Guid(c7223fc2aa5e6534d8c0cc28d70f3137) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Lancer/Lancer_Idle.png using Guid(c7223fc2aa5e6534d8c0cc28d70f3137) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f68d9e98fac623875f7a50ff3805316e') in 0.0397537 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6c2a1205485158bb67ce6e09f0f55ac DependenciesID=ece8485af44cc2c8a9ce99366326dc28 StaticDependenciesID=27f95856f3548c1a0d3915e614db5e3b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Lancer/Lancer_Up_Attack.png
+  importAddress: Guid(5d92c8a842a6efe4585b458695c77117) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Lancer/Lancer_Up_Attack.png using Guid(5d92c8a842a6efe4585b458695c77117) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '79e50d35fce91f3f7b7c896bd5dfa5cf') in 0.0464889 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f9098e18f48454be7a81c5ae0d24698 DependenciesID=b01d811b25e3e65a6465a2a308a73eb4 StaticDependenciesID=0d0bf0889b9cca65f765de410fc64e23 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Tools/Tool_04.png
+  importAddress: Guid(31cb52587103a5643a09e71b181effe9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Tools/Tool_04.png using Guid(31cb52587103a5643a09e71b181effe9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b3475e8bcbdea26d871956194519c5bd') in 0.0094543 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f967b7fde9d3e7dd6488fe811d73e3c DependenciesID=27d673fbdd6b033546f0c45fa510d1cd StaticDependenciesID=3ea7d23529dc126d3770c0526668bb71 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Warrior/Warrior_Guard.png
+  importAddress: Guid(ae2f5e06c18662046a3a4f59cf9f3b6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Warrior/Warrior_Guard.png using Guid(ae2f5e06c18662046a3a4f59cf9f3b6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '26d0749a7bd8525720958ef54489b0ef') in 0.0144707 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b2999690f18ebaae81b7b16f5caf050 DependenciesID=494076984a24aa09c31e9e490624e2cd StaticDependenciesID=2425da7c2e87b811d26ac1ede8b9c433 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Cursors/Cursor_01.png
+  importAddress: Guid(a9e07c4afe247de46b5fe2d11db2067a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Cursors/Cursor_01.png using Guid(a9e07c4afe247de46b5fe2d11db2067a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f2b58483a91e20a17c43168a1971808f') in 0.0074348 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d6124bd606e1f07e3f8aa8dba07e6460 DependenciesID=2593f87570a0f94afd62a39f62eea583 StaticDependenciesID=41038ec07994ce36736319a3985cf254 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Particle FX/Fire_01.png
+  importAddress: Guid(47ab58252867ed44da9efb5c1cb03a47) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Particle FX/Fire_01.png using Guid(47ab58252867ed44da9efb5c1cb03a47) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'a595c69d4987e9aa36ec42e9e41850ab') in 0.3015379 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae2606968a9a09daf4b5154a0e9625bf DependenciesID=0a3843b7bc73f73b42cc6753ec5ef60e StaticDependenciesID=81e49829b2233748c162a2482301bedb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Decorations/Rocks in the Water/Water Rocks_01.png
+  importAddress: Guid(578e6d06c86c7cb44b1c2c685d56740d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Decorations/Rocks in the Water/Water Rocks_01.png using Guid(578e6d06c86c7cb44b1c2c685d56740d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'e2676cf345b37f42568338d2d6f1b8bd') in 0.065958 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7c1ce7009972696eb9f7bbd81ef88336 DependenciesID=1704a96b1e9f2839fb44a70a54e8af06 StaticDependenciesID=1f4a0be695053e16c1396f22d10e41e9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Lancer/Lancer_Run.png
+  importAddress: Guid(76ce183324f90ef4c8d1585214c32ca2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Lancer/Lancer_Run.png using Guid(76ce183324f90ef4c8d1585214c32ca2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '3b7a1b0cf7c126e9fef43dfad97c328c') in 0.033146 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=31c80a1272e1b3f4d542c9b3ce43a558 DependenciesID=b92a332031c686a0ee6dc879e8f2d46c StaticDependenciesID=bb57fd5b21b7a30f65259f1dc7a787eb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Buildings/Blue Buildings/Monastery.png
+  importAddress: Guid(ba2d6d59507fed5489043c78a899b321) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Buildings/Blue Buildings/Monastery.png using Guid(ba2d6d59507fed5489043c78a899b321) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'cc4eb4ffd2be9789d99e782d046c6b50') in 0.0161133 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a60806e5e21dc78a7fd8b30cb4c114fc DependenciesID=e54adae202c248ed9d9479f73d41de75 StaticDependenciesID=98e91ce129cb0a92ab1b992d7dbd53f3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_06.png
+  importAddress: Guid(9cc49a47b9fe5c34ab116323e2503626) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_06.png using Guid(9cc49a47b9fe5c34ab116323e2503626) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f59ac66b7f781e35ccf22bc1c9159bfc') in 0.0083806 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=27d417289af87cff673846a3a070d434 DependenciesID=00996b344805ef4a5b011609e4fc35ef StaticDependenciesID=3a04dd07692ca4876a15d1d85ad0a82f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Lancer/Lancer_Down_Defence.png
+  importAddress: Guid(ef9d0b3f2c9838340bb04b9cc737de73) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Lancer/Lancer_Down_Defence.png using Guid(ef9d0b3f2c9838340bb04b9cc737de73) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '9466fa75e3848aaf4b8df25d83f91b08') in 0.0200485 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6984cb4a4fcafabcc8c3dcfa9382bd8 DependenciesID=6bf85238e903935cef1ae4ca48090bf7 StaticDependenciesID=fc931e4bdb05c3b426dc1faeac5b3ae7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Run.png
+  importAddress: Guid(df318a7d2618b8847a8985ae46700b7d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Run.png using Guid(df318a7d2618b8847a8985ae46700b7d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'a6ea7a8e32e414af303740a2c6cf5e31') in 0.0233278 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5619cb6bbe22f5483d00460aea866b3a DependenciesID=941eab18f3a44a4a66857b99f8d3a320 StaticDependenciesID=e8101a00d7a36568cda8b4316ebdd5a1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Pawn/Pawn_Idle Meat.png
+  importAddress: Guid(86af773ffbb007944a07848353c39034) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Pawn/Pawn_Idle Meat.png using Guid(86af773ffbb007944a07848353c39034) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '1a81cfcdf0e26959a87527da4eff77d9') in 0.017449 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7f0672165b813a9b428a2d2ea5a9cae7 DependenciesID=b39d483188bf3d402cc5151b6bcee07d StaticDependenciesID=e79fd624703f17012efad6ad5060d4c5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Buildings/Yellow Buildings/Monastery.png
+  importAddress: Guid(afc26977471376e4e88bf3f5fd694a9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Buildings/Yellow Buildings/Monastery.png using Guid(afc26977471376e4e88bf3f5fd694a9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'fc1a0a4f2c79f4e379af866ec80ba8da') in 0.009917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4a3edb22d7ab0af1f745df4b580f12b DependenciesID=8ebd459c7d3010ca134d0bf8177adde5 StaticDependenciesID=944f11908142af4a81ff3bcf6075b89a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Idle Pickaxe.png
+  importAddress: Guid(bedd9e7276b37a249afe5aa9cb41443f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Idle Pickaxe.png using Guid(bedd9e7276b37a249afe5aa9cb41443f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'fba5b40ca379489db971353477428e46') in 0.023585 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=301a69c84360b6da8c1a7100c4d0962d DependenciesID=a0baa8bd1bc062590aa9428dea94bdd4 StaticDependenciesID=e8f17aa0be9b81383cb5adeb6735cdbd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Archer/Arrow.png
+  importAddress: Guid(3e3d92af666fb3e4084f47e961fe3b5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Archer/Arrow.png using Guid(3e3d92af666fb3e4084f47e961fe3b5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '117a49312bba25b2c4add502873d4a8d') in 0.0098451 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f43efcfa95978a1f4f6d6a538e296d28 DependenciesID=dbff8dfb9a5add00cfb889720b52f71a StaticDependenciesID=01968cf3289c2781a8cf1836e71b7f37 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Pawn/Pawn_Idle Hammer.png
+  importAddress: Guid(cb99f2619eefae24d94272bbd7daa46b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Pawn/Pawn_Idle Hammer.png using Guid(cb99f2619eefae24d94272bbd7daa46b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'e8d2d9b519dd399a67ec9d09efa075ab') in 0.0245908 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b62a5e4989ded49518cf7a2ed67f3c63 DependenciesID=385dafbc86805ba3bdfc4e4aa9ff08a1 StaticDependenciesID=12384e839ba4ef842ff80a7ec7b69f13 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Pawn/Pawn_Idle Axe.png
+  importAddress: Guid(4f5428858b5d57b49961bf0579b862bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Pawn/Pawn_Idle Axe.png using Guid(4f5428858b5d57b49961bf0579b862bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '58ddb1c78e2f59f732fa8b6cdd6ef0e7') in 0.0275667 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9207e0c3bf2d5569fcf67d9554b1ff8d DependenciesID=b4ca51721b8ac5c042a69b3613e4b7c9 StaticDependenciesID=e23c8b946b97a031efebbfdcd8caf853 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Pawn/Pawn_Run Axe.png
+  importAddress: Guid(325e28ba3004afe4b9776f8b8f4202d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Pawn/Pawn_Run Axe.png using Guid(325e28ba3004afe4b9776f8b8f4202d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'db6dc6a9a733267077e1308f591aa3e1') in 0.0272598 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d84491ec0218c99ef36101f55226bbe DependenciesID=b258bf1d97616e0464efc086adc84d86 StaticDependenciesID=33d8e77d03b86b1435739f56f5b06dbb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Warrior/Warrior_Run.png
+  importAddress: Guid(3fa1342789853584d905ab180902cc9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Warrior/Warrior_Run.png using Guid(3fa1342789853584d905ab180902cc9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'c6dcadb0a7166f88df7ef10203a85982') in 0.2647397 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e64379c28dda251e73fb675539d706e6 DependenciesID=d65f365ceb46f89bb21bc3b98986ffdf StaticDependenciesID=1a523c4488429bd23f21cc7e906f4d55 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_10.png
+  importAddress: Guid(333403708b6660940a7a73a1b4b97f9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_10.png using Guid(333403708b6660940a7a73a1b4b97f9d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '3d5a48abaf4af9bb4c98f336cf1483f4') in 0.0570675 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=94194e663b8268eb4f9e0f268393cd5f DependenciesID=9ea4276212bd9e724f05899856d983ee StaticDependenciesID=f36288aa489c77441de1661c20a4d594 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Pawn/Pawn_Run Knife.png
+  importAddress: Guid(266245c0748f8f041889865d686eb20e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Black Units/Pawn/Pawn_Run Knife.png using Guid(266245c0748f8f041889865d686eb20e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'c9397da077c694a20eff6851c5f8325f') in 0.1346238 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2005d1c684e3609f36905b6bb52caf4f DependenciesID=1a92b656f0044d40cae8e9b1466a9145 StaticDependenciesID=2495efd1b576c081fcd3f37285f192c5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000102 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Archer/Archer_Run.png
+  importAddress: Guid(8b5d58fc1cd3e47499053a3d24b867cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Archer/Archer_Run.png using Guid(8b5d58fc1cd3e47499053a3d24b867cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b6dbba88f530317f63182d1c7c347341') in 0.0419122 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc7a56cff11a151964669e24fbd425bc DependenciesID=2a16084935f7a825e68c192bbc56cab7 StaticDependenciesID=a8b360ed6a451d670b2973409001a205 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Buttons/SmallBlueSquareButton_Regular.png
+  importAddress: Guid(b75ebc1fa2785564ca7fa8987cd69b6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Buttons/SmallBlueSquareButton_Regular.png using Guid(b75ebc1fa2785564ca7fa8987cd69b6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '1e129071eeaaf9a842b4ff99a72c58d8') in 0.0470017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6425c415cdd8035cf44c2850b547eff1 DependenciesID=d0acaca6365a8b23ef3b20b7cc47ba10 StaticDependenciesID=d28866dc32549c2dea8b57e87f57c1b9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Icons/Icon_09.png
+  importAddress: Guid(5564c28e26709044b9417890a7142c8d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Icons/Icon_09.png using Guid(5564c28e26709044b9417890a7142c8d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b9d6daeb4ad2e38840906c97a7431e43') in 0.0344164 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=afed406727f11d0b64ac6e87fc11a30b DependenciesID=a8784c6214315afe2f326638754e8287 StaticDependenciesID=f63b53f71dfb0ccd4bd5f825579d6179 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Lancer/Lancer_Idle.png
+  importAddress: Guid(ddd91fc64f5e94e44955e89f127392bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Lancer/Lancer_Idle.png using Guid(ddd91fc64f5e94e44955e89f127392bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'adb6ab91bc98c32c6b150d9ac8341070') in 0.0878756 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9f338b9fbfc5f199f20bc9a4cf544bc4 DependenciesID=6e06db4027a2b77f901ec41ba836a34f StaticDependenciesID=fa6458542a69aeb4b2530c7e65475734 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Pawn/Pawn_Run Gold.png
+  importAddress: Guid(cc4fe2aa9b30ff642b6eeb68635ac2f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Blue Units/Pawn/Pawn_Run Gold.png using Guid(cc4fe2aa9b30ff642b6eeb68635ac2f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '9d31786d4f141e89c08996d5101aa8d4') in 0.0193734 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=65af60c1f4233299a7cd045c8720f273 DependenciesID=bc36013d29792288f088a55bdd4ad411 StaticDependenciesID=622112c1be217845b5ff55b1c0594919 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Buildings/Red Buildings/Archery.png
+  importAddress: Guid(c520b8071d681794e9b3a1438ca4610c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Buildings/Red Buildings/Archery.png using Guid(c520b8071d681794e9b3a1438ca4610c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '465f69033ea1496fcbb82115039d387a') in 0.0110519 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7d3c1fd8aabc539aabf4978947b19b5 DependenciesID=a22fcf82b0311fe32e599c4458f3e3b4 StaticDependenciesID=2c1ffbfdf21c4d887c570f2368212323 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_12.png
+  importAddress: Guid(fc4659d6f51fb3144be97cb39da7f499) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Human Avatars/Avatars_12.png using Guid(fc4659d6f51fb3144be97cb39da7f499) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '38cb14cf7dfef4e20225638cb4c5418c') in 0.0106624 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=19747d49250d6ea8b0db19b7c8af24ca DependenciesID=907a6fbc1dd06cda27066a2da63cd2b8 StaticDependenciesID=ac824964148204d5d9e0459782b932f1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Wood Table/WoodTable_Slots.png
+  importAddress: Guid(3ff55642fad42dd43aa13d00e1eb501c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/UI Elements/UI Elements/Wood Table/WoodTable_Slots.png using Guid(3ff55642fad42dd43aa13d00e1eb501c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '98510db1f6743ad7d034120935d14bd7') in 0.0331211 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3beaa0eef4bf23e2ffbeb8f72aa55004 DependenciesID=0d44c372275d2ebd03525f429723e7a5 StaticDependenciesID=10ebcbf4285a3e329fc92946a5fe5ad8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Warrior/Warrior_Idle.png
+  importAddress: Guid(49f213d06bce9b8468cd0eeed00293f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Red Units/Warrior/Warrior_Idle.png using Guid(49f213d06bce9b8468cd0eeed00293f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '1f834a7bbe6da6d6a0fca76f3da14f56') in 0.0270171 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0eedb3a0011ec7cc43201e99d14eb211 DependenciesID=616a41fa598d75b6b8286cb84b1d74ab StaticDependenciesID=2fe68029db65a1953eeeb164df5863fa 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Idle Hammer.png
+  importAddress: Guid(4d10ab1497f3f7146bc64f4f50a85e65) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Idle Hammer.png using Guid(4d10ab1497f3f7146bc64f4f50a85e65) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '321fa4367b3186fbb6e3d921a0e189b3') in 0.0250142 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c5b3f657941aa01b3900a07597ae5a9e DependenciesID=1aa5e31b35c5ee3c331f0c1b347d2162 StaticDependenciesID=77840d03d223075348a8e55dc1528954 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Stump 4.png
+  importAddress: Guid(3cdb556eeba7a5e4fb82a51638788ef5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Stump 4.png using Guid(3cdb556eeba7a5e4fb82a51638788ef5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '44a5ad808de27e071c22f3065037bd24') in 0.0089332 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9f93fbd34a010e7997c8d0d7229c8583 DependenciesID=d94e4496725eab9e873d648309bc65cf StaticDependenciesID=6e23c7deedbe6983e050184e0e3faecd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Particle FX/Fire_02.png
+  importAddress: Guid(3743ce0f3516a904da28217a1511360d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Particle FX/Fire_02.png using Guid(3743ce0f3516a904da28217a1511360d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '5f716b91ab10ed8a42c1e1bc17c6fefa') in 0.0466818 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=73c13859548f0b417e6c78d4b113eafd DependenciesID=fd8ba2608d4dad55f6bfd72288f84b36 StaticDependenciesID=a5d6946c35dc29ff7557fc163631091e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Idle Meat.png
+  importAddress: Guid(c68da26591a4d5146bee8ec396a29b3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Yellow Units/Pawn/Pawn_Idle Meat.png using Guid(c68da26591a4d5146bee8ec396a29b3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '57411813a509b9d569da22c5d0c27c7c') in 0.0165253 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3cd6ba715a55162ad29cdddae8ed81e DependenciesID=814b0169774cb2bb80ad788c57d4f445 StaticDependenciesID=4b21a6abf948c1dd7ad3efff078cfdff 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Lancer/Lancer_Down_Defence.png
+  importAddress: Guid(5ff9cf7422a4f6c4f916e822e0bb6b51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Lancer/Lancer_Down_Defence.png using Guid(5ff9cf7422a4f6c4f916e822e0bb6b51) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'bc82cff1e782d3f6bcbe5dfb2ba92af6') in 0.0222984 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c0b4e441c87d1bda8d51019d45ae1ef6 DependenciesID=fb3878efee5f5e7ca30b9583e523f359 StaticDependenciesID=ac8a5020d704e23ee6712d2537ba18ab 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Pawn/Pawn_Idle Wood.png
+  importAddress: Guid(da433c4c63ef0fd4dbcde490806cce07) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Units/Purple Units/Pawn/Pawn_Idle Wood.png using Guid(da433c4c63ef0fd4dbcde490806cce07) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '0ef3d393c02deec07ad2604c48babacf') in 0.0324136 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=248284e15976e89ec6efa1b030d3d937 DependenciesID=c69cdec3635836b3b9d72fec27b86eeb StaticDependenciesID=a911822bd5de8ee61ac1a8ddda2556a1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree4.png
+  importAddress: Guid(777a1f13adabe354d8001001a00fe9b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SPRITES E TEXTURES/Tiny Swords (Free Pack)/Terrain/Resources/Wood/Trees/Tree4.png using Guid(777a1f13adabe354d8001001a00fe9b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '7568c05bcbfb012917f371418ed9ef7e') in 0.0993317 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=96d7898e798757140e31cd4c433f4754 DependenciesID=10b9b46b2d64ea41803d36b5a580b3a5 StaticDependenciesID=210cfb5ba944a45b69c6a01d046204c7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
